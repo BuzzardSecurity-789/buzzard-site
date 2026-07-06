@@ -1,0 +1,12 @@
+export { default as Hero } from "./hero";
+export { default as ClientsMarquee } from "./clientsMarquee";
+export { default as Quotation } from "./quotation";
+export { default as Services } from "./services";
+export { default as Process } from "./process";
+export { default as WhyBuzzard } from "./whyBuzzard";
+export { default as Testimonials } from "./testimonials";
+export { default as Industries } from "./industries";
+export { default as Satisfaction } from "./satisfaction";
+export { default as Team } from "./team";
+export { default as Contact } from "./contact";
+export { default as CtaBanner } from "./ctaBanner";

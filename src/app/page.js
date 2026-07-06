@@ -1,7 +1,33 @@
-import React from 'react'
+import {
+  Hero,
+  ClientsMarquee,
+  Quotation,
+  Services,
+  Process,
+  WhyBuzzard,
+  Testimonials,
+  Industries,
+  Satisfaction,
+  Team,
+  Contact,
+  CtaBanner,
+} from "@/sections";
 
-export default function page() {
+export default function Home() {
   return (
-    <div>page</div>
-  )
+    <>
+      <Hero />
+      <ClientsMarquee />
+      <Quotation />
+      <Services />
+      <Process />
+      <WhyBuzzard />
+      <Testimonials />
+      <Industries />
+      <Satisfaction />
+      <Team />
+      <Contact />
+      <CtaBanner />
+    </>
+  );
 }

@@ -1,2 +1,53 @@
 @import "tailwindcss";
 
+@theme {
+  /* Palette */
+  --color-accent: #7fa8b8;
+  --color-accent-deep: #4e7484;
+  --color-ink: #1c2b33;
+  --color-body: #29343b;
+  --color-slate: #3a464d;
+  --color-muted: #7c8a91;
+  --color-muted-2: #93a0a7;
+  --color-mist: #f1f4f5;
+  --color-light: #cfe1e8;
+
+  /* Type */
+  --font-serif: var(--font-cormorant), serif;
+  --font-sans: var(--font-hanken), sans-serif;
+
+  /* Animations */
+  --animate-hero-cycle: bz-hero 21s ease-in-out infinite;
+  --animate-dot-cycle: bz-dot 21s ease-in-out infinite;
+  --animate-marquee: bz-slide 26s linear infinite;
+
+  @keyframes bz-hero {
+    0% { opacity: 0; transform: translateY(16px); }
+    3% { opacity: 1; transform: none; }
+    30% { opacity: 1; transform: none; }
+    34% { opacity: 0; transform: translateY(-16px); }
+    100% { opacity: 0; transform: translateY(-16px); }
+  }
+  @keyframes bz-dot {
+    0% { opacity: 0.38; width: 9px; }
+    3% { opacity: 1; width: 30px; }
+    30% { opacity: 1; width: 30px; }
+    34% { opacity: 0.38; width: 9px; }
+    100% { opacity: 0.38; width: 9px; }
+  }
+  @keyframes bz-slide {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-cycle,
+  .animate-dot-cycle,
+  .animate-marquee {
+    animation: none !important;
+  }
+  .animate-hero-cycle {
+    opacity: 1 !important;
+  }
+}

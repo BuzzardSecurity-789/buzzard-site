@@ -1,0 +1,32 @@
+export const whys = [
+  {
+    num: "01",
+    title: "Elite Backgrounds",
+    body: "Every agent comes from a verified military or law enforcement career, bringing real operational experience to your protection.",
+  },
+  {
+    num: "02",
+    title: "Fully Licensed & Insured",
+    body: "Buzzard Security operates with all required national and regional licenses, giving clients complete legal and regulatory confidence.",
+  },
+  {
+    num: "03",
+    title: "24/7 Command Center",
+    body: "Our operations center monitors all deployments in real time, ensuring immediate coordination and response at any hour.",
+  },
+  {
+    num: "04",
+    title: "Client-First Approach",
+    body: "We tailor every security plan to the specific risks and lifestyle of each client — no template solutions, only bespoke protection.",
+  },
+  {
+    num: "05",
+    title: "Wide Coverage",
+    body: "From urban financial districts to remote private estates, Buzzard deploys across all environments with consistent professionalism.",
+  },
+  {
+    num: "06",
+    title: "Transparent Reporting",
+    body: "Clients receive regular incident reports and security briefings, keeping you fully informed without ever compromising operational security.",
+  },
+];
