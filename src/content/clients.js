@@ -1,3 +1,5 @@
+export const clientsHeading = "Trusted by leading institutions";
+
 export const clients = [
   "First National Bank",
   "Meridian Tower",

@@ -1,5 +1,5 @@
 import Reveal from "@/components/reveal";
-import { services } from "@/content/services";
+import { services, servicesHeading } from "@/content/services";
 
 export default function Services() {
   return (
@@ -8,9 +8,9 @@ export default function Services() {
       className="bg-[linear-gradient(180deg,#F1F4F5_0%,#EEF1F2_100%)] px-6 py-24 md:px-14 md:py-[130px]"
     >
       <div className="mb-[70px] text-center">
-        <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent-deep">What We Do</p>
+        <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent-deep">{servicesHeading.eyebrow}</p>
         <h2 className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-ink">
-          Specialized in what matters most.
+          {servicesHeading.title}
         </h2>
       </div>
       <div className="mx-auto grid max-w-[940px] grid-cols-1 gap-6 sm:grid-cols-2">

@@ -1,3 +1,8 @@
+export const servicesHeading = {
+  eyebrow: "What We Do",
+  title: "Specialized in what matters most.",
+};
+
 export const services = [
   {
     num: "01",

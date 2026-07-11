@@ -1,3 +1,10 @@
+export const satisfactionHeading = {
+  stars: "★★★★★",
+  eyebrow: "Client Satisfaction",
+  title: "Trusted, retained, and recommended.",
+  body: "The numbers our clients keep coming back for — a record built on consistency, discretion, and results.",
+};
+
 export const satisfaction = [
   {
     stat: "98%",

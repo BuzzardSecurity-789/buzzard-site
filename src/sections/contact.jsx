@@ -5,7 +5,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { enquirySchema } from "@/lib/enquirySchema";
 import { sendEnquiry } from "@/app/actions/sendEnquiry";
-import { contacts, serviceOptions } from "@/content/contacts";
+import { contacts, serviceOptions, contactContent, contactForm } from "@/content/contacts";
 
 const fieldClass =
   "w-full border border-accent-deep/[0.15] bg-mist px-[18px] py-[15px] font-sans text-[14px] text-body outline-none transition focus:border-accent focus:bg-white";
@@ -38,7 +38,7 @@ export default function Contact() {
       setSent(true);
       reset();
     } else {
-      setServerError(res.error || "Something went wrong.");
+      setServerError(res.error || contactForm.fallbackError);
     }
   }
 
@@ -48,13 +48,12 @@ export default function Contact() {
       className="grid grid-cols-1 items-start gap-14 bg-white px-6 py-24 md:px-14 md:py-[130px] lg:grid-cols-2 lg:gap-[88px]"
     >
       <div>
-        <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent-deep">Get in Touch</p>
+        <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent-deep">{contactContent.eyebrow}</p>
         <h2 className="mb-6 font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-ink">
-          Start with a conversation.
+          {contactContent.title}
         </h2>
         <p className="mb-11 max-w-[440px] text-[15px] leading-[1.85] text-muted">
-          Whether you need a quote, a consultation, or simply have questions about how we can protect what matters
-          most — we respond within 1 hour.
+          {contactContent.body}
         </p>
         <div className="flex flex-col gap-[18px]">
           {contacts.map((ct,idx) => (
@@ -80,29 +79,44 @@ export default function Contact() {
             <span className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-accent-deep to-accent text-[20px] text-white">
               ✓
             </span>
-            <h3 className="font-serif text-[26px] font-normal text-ink">Enquiry sent</h3>
-            <p className="text-[14px] text-muted">Thank you — our team will reply within 1 hour.</p>
+            <h3 className="font-serif text-[26px] font-normal text-ink">{contactForm.success.title}</h3>
+            <p className="text-[14px] text-muted">{contactForm.success.body}</p>
             <button
               onClick={() => setSent(false)}
               className="cursor-pointer text-[13px] text-accent-deep underline"
             >
-              Send another enquiry
+              {contactForm.success.again}
             </button>
           </div>
         ) : (
           <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-[18px]" noValidate>
             <div className="grid grid-cols-2 gap-[18px]">
-              <Field label="First Name" error={errors.firstName?.message}>
-                <input type="text" placeholder="Marcus" className={fieldClass} {...register("firstName")} />
+              <Field label={contactForm.fields.firstName.label} error={errors.firstName?.message}>
+                <input
+                  type="text"
+                  placeholder={contactForm.fields.firstName.placeholder}
+                  className={fieldClass}
+                  {...register("firstName")}
+                />
               </Field>
-              <Field label="Last Name" error={errors.lastName?.message}>
-                <input type="text" placeholder="Harlow" className={fieldClass} {...register("lastName")} />
+              <Field label={contactForm.fields.lastName.label} error={errors.lastName?.message}>
+                <input
+                  type="text"
+                  placeholder={contactForm.fields.lastName.placeholder}
+                  className={fieldClass}
+                  {...register("lastName")}
+                />
               </Field>
             </div>
-            <Field label="Email Address" error={errors.email?.message}>
-              <input type="email" placeholder="you@company.com" className={fieldClass} {...register("email")} />
+            <Field label={contactForm.fields.email.label} error={errors.email?.message}>
+              <input
+                type="email"
+                placeholder={contactForm.fields.email.placeholder}
+                className={fieldClass}
+                {...register("email")}
+              />
             </Field>
-            <Field label="Service Needed" error={errors.service?.message}>
+            <Field label={contactForm.fields.service.label} error={errors.service?.message}>
               <select className={fieldClass} defaultValue={serviceOptions[0]} {...register("service")}>
                 {serviceOptions.map((opt) => (
                   <option key={opt} value={opt}>
@@ -111,10 +125,10 @@ export default function Contact() {
                 ))}
               </select>
             </Field>
-            <Field label="Message" error={errors.message?.message}>
+            <Field label={contactForm.fields.message.label} error={errors.message?.message}>
               <textarea
                 rows={4}
-                placeholder="Describe your security needs briefly..."
+                placeholder={contactForm.fields.message.placeholder}
                 className={`${fieldClass} resize-none`}
                 {...register("message")}
               />
@@ -127,10 +141,10 @@ export default function Contact() {
               disabled={isSubmitting}
               className="cursor-pointer self-start bg-gradient-to-br from-accent-deep to-accent px-9 py-[17px] text-[13px] font-semibold uppercase tracking-[0.1em] text-white shadow-[0_8px_26px_rgba(46,64,73,0.35)] transition hover:-translate-y-0.5 hover:brightness-110 disabled:opacity-60"
             >
-              {isSubmitting ? "Sending…" : "Send Enquiry →"}
+              {isSubmitting ? contactForm.submittingLabel : contactForm.submitLabel}
             </button>
             <p className="mt-0.5 text-[12px] text-muted-2">
-              Free, no-obligation consultation · We reply within 1 hour.
+              {contactForm.footnote}
             </p>
           </form>
         )}

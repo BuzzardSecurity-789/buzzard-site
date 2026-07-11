@@ -12,8 +12,8 @@ export default function Footer() {
       <div className="mb-14 grid grid-cols-2 gap-10 md:mb-[60px] md:grid-cols-[2fr_1fr_1fr_1fr] md:gap-12">
         <div className="col-span-2 md:col-span-1">
           <span className="mb-[18px] block font-serif text-[22px] font-semibold uppercase tracking-[0.14em] text-white">
-            Buzzard <span className="font-normal">Security</span>{" "}
-            <span className="text-[18px] font-normal tracking-[0.14em]">(Pvt) Ltd</span>
+            {footerBrand.nameLead} <span className="font-normal">{footerBrand.nameTrail}</span>{" "}
+            <span className="text-[18px] font-normal tracking-[0.14em]">{footerBrand.suffix}</span>
           </span>
           <p className="max-w-[280px] text-[13px] leading-[1.8] text-white/45">
             {footerBrand.tagline}

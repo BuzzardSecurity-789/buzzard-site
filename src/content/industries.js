@@ -1,3 +1,8 @@
+export const industriesHeading = {
+  eyebrow: "Industries We Serve",
+  title: "Protection for every sector.",
+};
+
 export const industries = [
   { title: "Banks & Finance", body: "Branch, vault, and cash-in-transit security." },
   { title: "Private Residences", body: "Estate patrols, access control, and monitoring." },

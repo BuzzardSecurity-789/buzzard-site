@@ -1,13 +1,13 @@
 import Reveal from "@/components/reveal";
-import { process } from "@/content/process";
+import { process, processHeading } from "@/content/process";
 
 export default function Process() {
   return (
     <section className="bg-white px-6 py-24 md:px-14 md:py-[130px]">
       <div className="mb-[70px] text-center">
-        <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent-deep">How We Work</p>
+        <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent-deep">{processHeading.eyebrow}</p>
         <h2 className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-ink">
-          From first call to full protection.
+          {processHeading.title}
         </h2>
       </div>
       <div className="mx-auto grid max-w-[1120px] grid-cols-1 gap-y-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-0">

@@ -13,7 +13,7 @@ export default function CtaBanner() {
         aria-hidden="true"
         className="pointer-events-none absolute right-[-30px] top-1/2 -translate-y-1/2 select-none font-serif text-[200px] font-semibold leading-none text-white/[0.05] md:text-[360px]"
       >
-        B
+        {ctaBanner.watermark}
       </div>
       <div className="relative mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-12">
         <div className="max-w-[620px]">
@@ -37,7 +37,7 @@ export default function CtaBanner() {
             href={`tel:${tel}`}
             className="flex items-center gap-2.5 pl-1 text-[14px] tracking-[0.06em] text-white/[0.78] no-underline transition-colors hover:text-white"
           >
-            or call {ctaBanner.phone} →
+            {ctaBanner.callPrefix} {ctaBanner.phone} →
           </a>
         </div>
       </div>

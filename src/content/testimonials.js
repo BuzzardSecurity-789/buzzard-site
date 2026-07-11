@@ -1,3 +1,8 @@
+export const testimonialsHeading = {
+  eyebrow: "Client Voices",
+  title: "Those we protect, speak.",
+};
+
 export const testimonials = [
   {
     quote:

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { quoteBenefits,photos } from "@/content/quoteBenefits";
+import { quoteBenefits, photos, quotation } from "@/content/quoteBenefits";
 
 export default function Quotation() {
   return (
@@ -26,6 +26,8 @@ export default function Quotation() {
           {photos.map((p,idx) => (
             <div
               key={idx}
+
+              
               className="relative overflow-hidden rounded-[22px] shadow-[0_18px_44px_rgba(28,43,51,0.14)]"
             >
               <Image
@@ -39,8 +41,8 @@ export default function Quotation() {
           ))}
         </div>
         <div className="absolute left-1/2 top-1/2 z-[4] flex h-[108px] w-[108px] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border-4 border-white bg-[linear-gradient(150deg,var(--color-accent-deep),var(--color-accent))] text-center text-white shadow-[0_12px_30px_rgba(28,43,51,0.3)]">
-          <span className="font-serif text-[34px] font-semibold leading-none">26</span>
-          <span className="mt-0.5 text-[9px] uppercase tracking-[0.14em]">Years</span>
+          <span className="font-serif text-[34px] font-semibold leading-none">{quotation.yearsBadge.value}</span>
+          <span className="mt-0.5 text-[9px] uppercase tracking-[0.14em]">{quotation.yearsBadge.label}</span>
         </div>
       </div>
 
@@ -48,14 +50,13 @@ export default function Quotation() {
       <div>
         <p className="mb-[22px] flex items-center gap-3 text-[11px] uppercase tracking-[0.24em] text-accent-deep">
           <span className="inline-block h-px w-[26px] bg-accent-deep" />
-          Request a Quotation
+          {quotation.eyebrow}
         </p>
         <h2 className="mb-[26px] font-serif text-[clamp(38px,4vw,58px)] font-light leading-[1.1] tracking-[-0.01em] text-ink">
-          A tailored quote, <span className="italic text-accent-deep">within 24 hours.</span>
+          {quotation.titleLead} <span className="italic text-accent-deep">{quotation.titleAccent}</span>
         </h2>
         <p className="mb-[34px] max-w-[460px] text-[15px] leading-[1.85] text-muted">
-          Every engagement is priced to your exact risk profile — no packages, no guesswork. Tell us what you need
-          protected and our team returns a clear, itemised quotation with no obligation.
+          {quotation.body}
         </p>
         <div className="mb-10 flex flex-col gap-4">
           {quoteBenefits.map((qb, i) => (
@@ -68,10 +69,10 @@ export default function Quotation() {
           ))}
         </div>
         <a
-          href="#contact"
+          href={quotation.cta.href}
           className="inline-block bg-gradient-to-br from-accent-deep to-accent px-9 py-4 text-[13px] font-semibold uppercase tracking-[0.1em] text-white no-underline shadow-[0_10px_30px_rgba(46,64,73,0.28)] transition hover:-translate-y-0.5 hover:brightness-110"
         >
-          Request Your Quote →
+          {quotation.cta.label}
         </a>
       </div>
     </section>
