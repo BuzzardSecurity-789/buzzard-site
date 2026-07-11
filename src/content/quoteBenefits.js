@@ -5,8 +5,8 @@ export const quoteBenefits = [
 ];
 
 export const photos = [
-  { src: "/images/officer-1.png", alt: "Buzzard security officer" },
-  { src: "/images/officer-2.png", alt: "Buzzard security officer" },
-  { src: "/images/officers-3.png", alt: "Buzzard security officers" },
-  { src: "/images/training-4.png", alt: "Buzzard security team training" },
+  { src: "/images/officer-1.jpeg", alt: "Buzzard security officer" },
+  { src: "/images/officer-2.jpeg", alt: "Buzzard security officer" },
+  { src: "/images/officer-3.jpeg", alt: "Buzzard security officers" },
+  { src: "/images/officer-4.jpeg", alt: "Buzzard security team training" },
 ];

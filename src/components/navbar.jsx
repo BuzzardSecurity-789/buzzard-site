@@ -3,7 +3,7 @@ import { navLinks, navCta } from "@/content/navLinks";
 
 export default function Navbar() {
   return (
-    <nav className="sticky top-0 z-[100] flex h-[76px] items-center justify-between border-b border-accent/10 bg-[#122026]/95 px-5 backdrop-blur-[14px] md:px-14">
+    <nav className="sticky top-0 z-[100] flex h-[76px] items-center justify-between  bg-[#122026]/95 px-5 backdrop-blur-[14px] md:px-14">
       <div className="flex items-center gap-3 md:gap-3.5">
         <Image
           src="/images/logo.png"

@@ -57,9 +57,9 @@ export default function Contact() {
           most — we respond within 1 hour.
         </p>
         <div className="flex flex-col gap-[18px]">
-          {contacts.map((ct) => (
+          {contacts.map((ct,idx) => (
             <div
-              key={ct.num}
+              key={idx}
               className="flex items-center gap-[18px] border border-accent-deep/10 bg-mist px-6 py-[22px]"
             >
               <div className="w-7 font-mono text-[11px] tracking-[0.1em] text-accent-deep">{ct.num}</div>

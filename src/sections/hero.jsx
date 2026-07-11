@@ -14,7 +14,7 @@ const gradientText =
 
 export default function Hero() {
   return (
-    <section className="relative flex min-h-[92vh] items-center justify-center overflow-hidden bg-ink text-center">
+    <section className="relative flex min-h-[calc(100vh-76px)] items-center justify-center overflow-hidden bg-ink text-center">
       <Swiper
         modules={[Autoplay, EffectFade, Pagination]}
         effect="fade"

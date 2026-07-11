@@ -23,9 +23,9 @@ export default function Quotation() {
           ✦
         </div>
         <div className="relative z-[1] grid grid-cols-[1.35fr_1fr] grid-rows-[200px_160px] gap-4">
-          {photos.map((p) => (
+          {photos.map((p,idx) => (
             <div
-              key={p.src}
+              key={idx}
               className="relative overflow-hidden rounded-[22px] shadow-[0_18px_44px_rgba(28,43,51,0.14)]"
             >
               <Image
