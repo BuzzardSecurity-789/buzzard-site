@@ -1,3 +1,8 @@
+export const processHeading = {
+  eyebrow: "How We Work",
+  title: "From first call to full protection.",
+};
+
 export const process = [
   {
     num: "01",

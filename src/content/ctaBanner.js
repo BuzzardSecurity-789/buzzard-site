@@ -4,5 +4,7 @@ export const ctaBanner = {
   titleAccent: "24 hours.",
   body: "Tell us what you need to protect. We'll assess the risk and send a discreet, no-obligation proposal — no pressure, no jargon.",
   primaryCta: { label: "Get Your Free Quote", href: "#contact" },
-  phone: "+1 (800) 892-2273",
+  callPrefix: "or call",
+  phone: "+923334054012",
+  watermark: "B",
 };

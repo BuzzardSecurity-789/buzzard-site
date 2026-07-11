@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 
+
 const variants = {
   rise: {
     hidden: { opacity: 0, y: 40 },

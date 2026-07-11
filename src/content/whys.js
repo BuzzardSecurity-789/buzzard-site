@@ -1,3 +1,8 @@
+export const whysHeading = {
+  eyebrow: "Why Buzzard",
+  title: "The difference is in the details.",
+};
+
 export const whys = [
   {
     num: "01",

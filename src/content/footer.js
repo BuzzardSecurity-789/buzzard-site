@@ -1,5 +1,8 @@
 export const footerBrand = {
   name: "Buzzard Security (Pvt) Ltd",
+  nameLead: "Buzzard",
+  nameTrail: "Security",
+  suffix: "(Pvt) Ltd",
   tagline:
     "Elite protection for those who demand reliability above all else. Serving banks, residences, commercial properties, and VIP clients.",
 };

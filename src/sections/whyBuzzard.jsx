@@ -1,5 +1,5 @@
 import Reveal from "@/components/reveal";
-import { whys } from "@/content/whys";
+import { whys, whysHeading } from "@/content/whys";
 
 export default function WhyBuzzard() {
   return (
@@ -10,9 +10,9 @@ export default function WhyBuzzard() {
       />
       <div className="relative">
         <div className="mb-[70px] text-center">
-          <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent">Why Buzzard</p>
+          <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent">{whysHeading.eyebrow}</p>
           <h2 className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-white">
-            The difference is in the details.
+            {whysHeading.title}
           </h2>
         </div>
         <div className="grid grid-cols-1 gap-px border border-accent/[0.12] bg-accent/[0.12] sm:grid-cols-2 lg:grid-cols-3">

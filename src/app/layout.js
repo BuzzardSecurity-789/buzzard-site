@@ -27,7 +27,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${cormorant.variable} ${hanken.variable} scroll-smooth`}>
-      <body className="overflow-x-hidden bg-white font-sans font-light text-body antialiased">
+      <body className="overflow-x-hidden bg-ink font-sans font-light text-body antialiased">
         <Navbar />
         <main>{children}</main>
         <Footer />
