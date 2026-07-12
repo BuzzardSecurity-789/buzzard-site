@@ -58,17 +58,10 @@ export default function Hero() {
         ))}
       </Swiper>
 
-      <svg
+      <div
         aria-hidden="true"
-        viewBox="0 0 1440 160"
-        preserveAspectRatio="none"
-        className="pointer-events-none absolute inset-x-0 bottom-[-1px] z-[2] block h-[130px] w-full"
-      >
-        <path
-          d="M0,160 L0,96 C240,20 480,20 720,74 C960,128 1200,150 1440,72 L1440,160 Z"
-          fill="#F1F4F5"
-        />
-      </svg>
+        className="pointer-events-none absolute inset-x-0 bottom-[-1px] z-[2] h-[130px] w-full bg-[url('/images/wave.svg')] bg-[length:100%_100%] bg-no-repeat"
+      />
     </section>
   );
 }

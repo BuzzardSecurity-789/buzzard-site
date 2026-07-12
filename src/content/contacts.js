@@ -24,9 +24,10 @@ export const contactForm = {
 };
 
 export const contacts = [
-  { num: "01", icon: "whatsapp", label: "Call or WhatsApp", value: "+923334054012" },
-  { num: "02", icon: "gmail", label: "Email", value: "buzzardlahore@gmail.com" },
-  { num: "03", label: "Headquarters", value: "Available for on-site assessments nationwide" },
+  { num: "", icon: "whatsapp", label: "Call or WhatsApp", value: "+923334054012" },
+  { num: "", icon: "gmail", label: "Email", value: "buzzardlahore@gmail.com" },
+  { num: "", label: "Head Office", value: "99 A Judicial phase-II Raiwind Road Lahore" },
+{ num: "", label: "Sub Office", value: "40  A Ali Town Raiwind Road Lahore" },
 ];
 
 export const serviceOptions = [
