@@ -1,4 +1,5 @@
 import { Cormorant_Garamond, Hanken_Grotesk } from "next/font/google";
+import "remixicon/fonts/remixicon.css";
 import "./globals.css";
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
