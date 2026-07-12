@@ -1,9 +1,14 @@
+"use client";
+
+import { useState } from "react";
 import Image from "next/image";
 import { navLinks, navCta, navBrand } from "@/content/navLinks";
 
 export default function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
-    <nav className="sticky top-0 z-[100] flex h-[76px] items-center justify-between  bg-[#122026]/95 px-5 backdrop-blur-[14px] md:px-14">
+    <nav className="sticky top-0 z-[100] flex h-[76px] items-center justify-between bg-[#122026]/95 px-5 backdrop-blur-[14px] md:px-14">
       <div className="flex items-center gap-3 md:gap-3.5">
         <Image
           src={navBrand.logo.src}
@@ -21,10 +26,10 @@ export default function Navbar() {
         </span>
       </div>
 
-      <div className="flex items-center gap-4 md:gap-9">
+      <div className="hidden items-center gap-9 md:flex">
         <a
           href={navCta.href}
-          className="cursor-pointer whitespace-nowrap bg-gradient-to-br from-accent-deep to-accent px-4 py-2.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-white no-underline shadow-[0_6px_20px_rgba(46,64,73,0.35)] transition hover:brightness-110 md:px-[26px] md:py-3 md:text-[12px]"
+          className="cursor-pointer whitespace-nowrap bg-gradient-to-br from-accent-deep to-accent px-[26px] py-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-white no-underline shadow-[0_6px_20px_rgba(46,64,73,0.35)] transition hover:brightness-110"
         >
           {navCta.label}
         </a>
@@ -32,12 +37,46 @@ export default function Navbar() {
           <a
             key={link.label}
             href={link.href}
-            className="hidden text-[12px] font-normal uppercase tracking-[0.12em] text-white/[0.66] no-underline transition-colors hover:text-white md:inline-block"
+            className="text-[12px] font-normal uppercase tracking-[0.12em] text-white/[0.66] no-underline transition-colors hover:text-white"
           >
             {link.label}
           </a>
         ))}
       </div>
+
+      <button
+        type="button"
+        aria-label="Toggle menu"
+        aria-expanded={menuOpen}
+        onClick={() => setMenuOpen(!menuOpen)}
+        className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 text-white md:hidden"
+      >
+        <span className="h-0.5 w-6 bg-white" />
+        <span className="h-0.5 w-6 bg-white" />
+        <span className="h-0.5 w-6 bg-white" />
+      </button>
+
+      {menuOpen && (
+        <div className="absolute left-0 right-0 top-full flex flex-col gap-1 bg-[#122026]/95 px-5 pb-5 pt-2 backdrop-blur-[14px] md:hidden">
+          {navLinks.map((link) => (
+            <a
+              key={link.label}
+              href={link.href}
+              onClick={() => setMenuOpen(false)}
+              className="py-2.5 text-[13px] font-normal uppercase tracking-[0.12em] text-white/[0.66] no-underline transition-colors hover:text-white"
+            >
+              {link.label}
+            </a>
+          ))}
+          <a
+            href={navCta.href}
+            onClick={() => setMenuOpen(false)}
+            className="mt-2 cursor-pointer whitespace-nowrap bg-gradient-to-br from-accent-deep to-accent px-6 py-3 text-center text-[12px] font-semibold uppercase tracking-[0.1em] text-white no-underline shadow-[0_6px_20px_rgba(46,64,73,0.35)] transition hover:brightness-110"
+          >
+            {navCta.label}
+          </a>
+        </div>
+      )}
     </nav>
   );
 }
