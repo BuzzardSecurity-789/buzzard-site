@@ -6,8 +6,10 @@ export const teamHeading = {
 export const portraitPlaceholder = "[ portrait ]";
 
 export const team = [
-  { initials: "MH", name: "Marcus Harlow", role: "Founder & CEO", photo: "" },
-  { initials: "LN", name: "Leila Nasser", role: "Director of Operations", photo: "" },
-  { initials: "DK", name: "Daniel Kovacs", role: "Head of VIP Protection", photo: "" },
-  { initials: "AJ", name: "Aisha Jaberi", role: "Risk & Intelligence Lead", photo: "" },
+  { initials: "", name: "Awais Shaukat", role: "Exective Director", photo: "/images/pic1.jpeg" },
+  { initials: "", name: "Azhar Hassan", role: "Finance Manager", photo: "/images/pic4.jpeg" },
+  { initials: "", name: "Shahid Abbas", role: "Operations Manger", photo: "/images/pic2.jpeg" },
+  { initials: "", name: "Muhammad Tariq", role: "Recovery Officer", photo: "/images/pic3.jpeg" },
+  { initials: "", name: "Touseeq Haider", role: "Professional Sheff", photo: "/images/cook.jpeg" },
+  
 ];

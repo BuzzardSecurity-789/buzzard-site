@@ -12,7 +12,43 @@ const fieldClass =
 
 const contactIcons = {
   whatsapp: <i className="ri-whatsapp-fill text-[40px] leading-none text-[#25D366]" aria-hidden="true" />,
-  gmail: <i className="ri-mail-fill text-[40px] leading-none text-[#EA4335]" aria-hidden="true" />,
+  gmail: (
+    <svg viewBox="52 42 88 66" className="h-[30px] w-10" aria-hidden="true">
+      <path fill="#4285F4" d="M58 108h14V74L52 59v43c0 3.32 2.69 6 6 6" />
+      <path fill="#34A853" d="M120 108h14c3.32 0 6-2.69 6-6V59l-20 15" />
+      <path fill="#FBBC04" d="M120 48v26l20-15v-8c0-7.42-8.47-11.65-14.4-7.2" />
+      <path fill="#EA4335" d="M72 74V48l24 18 24-18v26L96 92" />
+      <path fill="#C5221F" d="M52 51v8l20 15V48l-5.6-4.2c-5.94-4.45-14.4-.22-14.4 7.2" />
+    </svg>
+  ),
+  headOffice: (
+    <svg viewBox="0 0 64 64" className="h-10 w-10" aria-hidden="true">
+      <rect x="6" y="24" width="11" height="31" fill="#2E75B6" />
+      <rect x="47" y="24" width="11" height="31" fill="#2E75B6" />
+      <rect x="20" y="8" width="24" height="47" fill="#1F3864" />
+      <rect x="25" y="14" width="4" height="4" fill="#fff" />
+      <rect x="35" y="14" width="4" height="4" fill="#fff" />
+      <rect x="25" y="23" width="4" height="4" fill="#fff" />
+      <rect x="35" y="23" width="4" height="4" fill="#fff" />
+      <rect x="25" y="32" width="4" height="4" fill="#fff" />
+      <rect x="35" y="32" width="4" height="4" fill="#fff" />
+      <rect x="28" y="45" width="8" height="10" fill="#fff" />
+      <rect x="3" y="55" width="58" height="4" fill="#2E75B6" />
+    </svg>
+  ),
+  subOffice: (
+    <svg viewBox="0 0 64 64" className="h-10 w-10" aria-hidden="true">
+      <rect x="8" y="28" width="21" height="26" fill="#2E75B6" />
+      <rect x="11" y="32" width="4" height="4" fill="#fff" />
+      <rect x="17" y="32" width="4" height="4" fill="#fff" />
+      <rect x="23" y="32" width="4" height="4" fill="#fff" />
+      <rect x="11" y="40" width="4" height="4" fill="#fff" />
+      <rect x="17" y="40" width="4" height="4" fill="#fff" />
+      <rect x="23" y="40" width="4" height="4" fill="#fff" />
+      <path d="M34 20 49 8v46H34Z" fill="#1F3864" />
+      <rect x="5" y="54" width="54" height="4" fill="#2E75B6" />
+    </svg>
+  ),
 };
 
 function Field({ label, error, children }) {
@@ -76,6 +112,17 @@ export default function Contact() {
                   {ct.label}
                 </strong>
                 <span className="text-[15px]">{ct.value}</span>
+                {ct.mapUrl && (
+                  <a
+                    href={ct.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 flex items-center gap-1 text-[13px] text-accent-deep underline underline-offset-4 transition hover:text-accent"
+                  >
+                    <i className="ri-map-pin-2-fill" aria-hidden="true" />
+                    {ct.mapLabel}
+                  </a>
+                )}
               </div>
             </div>
           ))}
