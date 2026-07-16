@@ -20,14 +20,14 @@ export default function Team() {
             delay={i * 0.1}
             className="relative overflow-hidden border border-accent-deep/[0.12] bg-white transition-colors hover:border-accent"
           >
-            <div className="relative flex h-[220px] items-end overflow-hidden bg-[linear-gradient(150deg,#22333B,#2C4049)] p-4">
+            <div className="relative flex h-[220px] items-end overflow-hidden  p-4">
               {m.photo ? (
                 <Image
                   src={m.photo}
                   alt={m.name}
                   fill
                   sizes="(max-width: 1024px) 50vw, 25vw"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               ) : (
                 <>
