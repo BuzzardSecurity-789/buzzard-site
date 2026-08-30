@@ -34,4 +34,21 @@ export const whys = [
     title: "Transparent Reporting",
     body: "Clients receive regular incident reports and security briefings, keeping you fully informed without ever compromising operational security.",
   },
+  {
+  num: "07",
+  title: "Advanced Security Standards",
+  body: [
+    "Our security personnel are highly trained ex-armed forces and para-military professionals.",
+    "We maintain modern equipment and disciplined security procedures to ensure reliable protection."
+  ],
+},
+{
+  num: "08",
+  title: "Trusted & Verified Personnel",
+  body: [
+    "Every security guard undergoes an extensive background check before deployment.",
+    "Guard credentials are regularly verified through NADRA to maintain the highest level of trust and accountability."
+  ],
+},
+
 ];

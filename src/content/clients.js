@@ -1,11 +1,9 @@
 export const clientsHeading = "Trusted by leading institutions";
 
 export const clients = [
-  "First National Bank",
-  "Meridian Tower",
-  "Royal Estate Group",
-  "Capital Credit Union",
-  "Prestige Holdings",
-  "Lakeview Residences",
-  "Executive Aviation",
+  "/images/logo1.png",
+  "/images/logo2.png",
+  "/images/logo3.png",
+  "/images/logo4.png",
+  "/images/logo5.png",
 ];
