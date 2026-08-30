@@ -1,5 +1,5 @@
 import { clients, clientsHeading } from "@/content/clients";
-
+import Image from "next/image"
 export default function ClientsMarquee() {
   
   return (
@@ -9,13 +9,13 @@ export default function ClientsMarquee() {
       </p>
       <div className="relative overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)] [-webkit-mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)]">
         <div className="flex w-max items-center gap-[72px] animate-marquee">
-          {clients.map((name, i) => (
-            <span
-              key={i}
-              className="whitespace-nowrap font-serif text-[19px] font-semibold uppercase tracking-[0.1em] text-muted"
-            >
-              {name}
-            </span>
+          {[...clients,...clients,...clients].map((item, i) => (
+            <Image
+             key={i}
+             height={100}
+             width={200}
+             src={item}
+            />
           ))}
         </div>
       </div>
