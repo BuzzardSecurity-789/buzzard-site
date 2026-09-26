@@ -15,6 +15,7 @@ export default function ClientsMarquee() {
              height={100}
              width={200}
              src={item}
+             alt=""
             />
           ))}
         </div>

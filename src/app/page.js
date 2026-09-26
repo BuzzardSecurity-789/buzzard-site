@@ -16,7 +16,7 @@ import {
 export default function Home() {
   return (
     <>
-      <Hero />
+       <Hero />
       <ClientsMarquee />
       <Quotation />
       <Services />

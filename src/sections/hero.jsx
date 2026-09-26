@@ -23,18 +23,18 @@ export default function Hero() {
         speed={1000}
         autoplay={{ delay: 6000, disableOnInteraction: false }}
         pagination={{ clickable: true }}
-        className="absolute inset-0 h-full w-full [--swiper-pagination-bottom:96px] [--swiper-pagination-bullet-horizontal-gap:5px] [--swiper-pagination-bullet-inactive-color:#ffffff] [--swiper-pagination-bullet-inactive-opacity:0.35] [--swiper-pagination-bullet-size:9px] [--swiper-pagination-color:var(--color-accent)]"
+        className="absolute inset-0 h-full w-full"
       >
         {heroSlides.map((slide, i) => (
           <SwiperSlide key={i}>
-            <div className="relative flex h-full w-full items-center justify-center px-6 pb-[180px] pt-[120px] md:px-14">
+            <div className="relative flex h-full w-full items-center justify-center  pb-[180px] pt-[390px] md:px-14">
               <Image
                 src={slide.image}
                 alt={slide.eyebrow}
                 fill
                 priority={i === 0}
                 sizes="100vw"
-                className="object-cover"
+                className="object-cover object-top"
               />
               <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(15,22,26,0.55)_0%,rgba(15,22,26,0.32)_42%,rgba(15,22,26,0.72)_100%)]" />
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_75%_at_50%_48%,rgba(15,22,26,0.45)_0%,transparent_70%)]" />
