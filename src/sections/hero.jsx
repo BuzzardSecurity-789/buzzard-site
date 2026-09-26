@@ -27,7 +27,7 @@ export default function Hero() {
       >
         {heroSlides.map((slide, i) => (
           <SwiperSlide key={i}>
-            <div className="relative flex h-full w-full items-center justify-center  pb-[180px] pt-[390px] md:px-14">
+            <div className="relative flex h-full w-full items-center justify-center overflow-hidden px-6 pb-16 pt-28 sm:px-10 sm:pb-20 sm:pt-32 md:px-14 md:pb-24 md:pt-36 lg:pb-[180px] lg:pt-[390px]">
               <Image
                 src={slide.image}
                 alt={slide.eyebrow}
@@ -40,16 +40,16 @@ export default function Hero() {
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_75%_at_50%_48%,rgba(15,22,26,0.45)_0%,transparent_70%)]" />
 
               <div className="relative flex w-full max-w-[860px] flex-col items-center justify-center">
-                <p className="mb-[26px] flex items-center gap-3.5 text-[11px] uppercase tracking-[0.28em] text-accent">
+                <p className="mb-[18px] flex items-center gap-2.5 text-center text-[10px] uppercase tracking-[0.24em] text-accent sm:mb-[26px] sm:gap-3.5 sm:text-[11px] sm:tracking-[0.28em]">
                   <span className="inline-block h-px w-9 bg-accent" />
                   {slide.eyebrow}
                 </p>
-                <h1 className="mb-7 font-serif text-[clamp(52px,6vw,88px)] font-light leading-[1.05] tracking-[-0.015em] text-white">
+                <h1 className="mb-5 font-serif text-[clamp(34px,8vw,88px)] font-light leading-[1.1] tracking-[-0.015em] text-white sm:mb-7 sm:leading-[1.05]">
                   {slide.line1}
                   <br />
                   <span className={gradientText}>{slide.line2}</span>
                 </h1>
-                <p className="max-w-[520px] text-base font-light leading-[1.75] text-white/70">
+                <p className="max-w-[520px] text-sm font-light leading-[1.65] text-white/70 sm:text-base sm:leading-[1.75]">
                   {slide.body}
                 </p>
               </div>
