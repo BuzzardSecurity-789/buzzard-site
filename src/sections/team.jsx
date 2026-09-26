@@ -11,7 +11,7 @@ export default function Team() {
           {teamHeading.title}
         </h2>
       </div>
-      <div className="mx-auto grid max-w-[1040px] grid-cols-2 gap-6 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-[1040px] grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {team.map((m, i) => (
           <Reveal
             key={m.name}
@@ -26,7 +26,7 @@ export default function Team() {
                   src={m.photo}
                   alt={m.name}
                   fill
-                  sizes="(max-width: 1024px) 50vw, 25vw"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   className="object-cover object-top"
                 />
               ) : (
