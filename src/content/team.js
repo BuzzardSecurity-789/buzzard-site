@@ -12,7 +12,7 @@ export const team = [
   { initials: "", name: "Shahid Abbas", role: "Operations Manager", photo: "/images/pic2.png" },
   { initials: "", name: "Salman Javed", role: "Account Officer", photo: "/images/pic5.jpeg" },
   { initials: "", name: "Muhammad Ashraf", role: "Marketing Exective", photo: "/images/pic6.jpeg" }, 
-  { initials: "", name: "Muhammad Tariq", role: "Recovery Officer", photo: "/images/pic7.jpeg" },
+  { initials: "", name: "Muhammad Tariq", role: "Recovery Officer", photo: "/images/pic7.png" },
   { initials: "", name: "Touseeq Haider", role: "Professional Sheff", photo: "/images/cook.jpeg" },
   
 ];
