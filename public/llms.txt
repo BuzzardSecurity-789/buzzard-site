@@ -1,0 +1,25 @@
+# Buzzard Security (Pvt) Ltd
+
+> Buzzard Security is a licensed private security company based in Lahore, Pakistan, providing armed guard services, VIP personal protection, residential security, and building/facility security for banks, private residences, corporate offices, retail, events, and construction sites. Personnel are drawn from verified military and law enforcement backgrounds, supported by a 24/7 command center, with 26 years of operating history.
+
+## Site
+
+- [Homepage](https://buzzardsecurity.com/): Services, industries served, why choose Buzzard, leadership team, client satisfaction stats, quotation request, and contact form — all on one page.
+
+## Services
+
+- Armed Guard Services — licensed armed personnel for banks, corporate HQs, and high-value facilities, 24/7.
+- VIP Personal Protection — discreet close-protection for executives, dignitaries, and high-net-worth individuals.
+- Residential Security — access control, patrols, monitoring, and emergency response for private homes and estates.
+- Building & Facility Security — layered access control and incident response for commercial and institutional buildings.
+
+## Contact
+
+- Phone / WhatsApp: +92 333 4054012
+- Email: buzzardlahore@gmail.com
+- Head Office: 99 A, Judicial Phase-II, Raiwind Road, Lahore, Pakistan
+- Sub Office: 40 A, Ali Town, Raiwind Road, Lahore, Pakistan
+
+## Optional
+
+- [Full site content](https://buzzardsecurity.com/llms-full.txt): Complete text of all sections on the homepage, for models that need the full detail rather than this summary.
