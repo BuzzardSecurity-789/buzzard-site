@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { enquirySchema } from "@/lib/enquirySchema";
-import { sendEnquiry } from "@/app/actions/sendEnquiry";
+import { sendEnquiry } from "@/actions/sendEnquiry";
 import { contacts, serviceOptions, contactContent, contactForm } from "@/content/contacts";
 
 const fieldClass =

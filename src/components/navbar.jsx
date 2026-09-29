@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { navLinks, navCta, navBrand } from "@/content/navLinks";
+import Link from "next/link";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -10,6 +11,7 @@ export default function Navbar() {
   return (
     <nav className="sticky top-0 z-[100] flex h-[76px] items-center justify-between bg-[#122026]/95 px-5 backdrop-blur-[14px] md:px-14">
       <div className="flex items-center gap-3 md:gap-3.5">
+        <Link href="/">
         <Image
           src={navBrand.logo.src}
           alt={navBrand.logo.alt}
@@ -18,6 +20,7 @@ export default function Navbar() {
           priority
           className="h-11 w-11 shrink-0 rounded-full border border-white object-cover md:h-16 md:w-16"
         />
+        </Link>
         <span className="font-serif text-base font-semibold uppercase tracking-[0.14em] text-white sm:text-lg md:text-[23px]">
           {navBrand.nameLead} <span className="font-normal">{navBrand.nameTrail}</span>{" "}
           <span className="hidden text-[0.78em] font-normal tracking-[0.14em] sm:inline">
