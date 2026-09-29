@@ -35,12 +35,6 @@ export default function Team() {
                     aria-hidden="true"
                     className="absolute inset-0 bg-[repeating-linear-gradient(135deg,rgba(255,255,255,0.04)_0_2px,transparent_2px_20px)]"
                   />
-                  <div
-                    aria-hidden="true"
-                    className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 font-serif text-[70px] font-light text-white/[0.16]"
-                  >
-                    {m.initials}
-                  </div>
                   <span className="relative font-mono text-[9.5px] uppercase tracking-[0.14em] text-white/45">
                     {portraitPlaceholder}
                   </span>

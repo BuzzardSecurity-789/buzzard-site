@@ -6,13 +6,13 @@ export const teamHeading = {
 export const portraitPlaceholder = "[ portrait ]";
 
 export const team = [
-  { initials: "", name: "Major Shuakat Ali(R)", role: "Chief Exective Officer", photo: "/images/major.jpeg" },
-  { initials: "", name: "Awais Shaukat", role: "Exective Director", photo: "/images/pic1.jpeg" },
-  { initials: "", name: "Azhar Hassan", role: "Finance Manager", photo: "/images/pic4.png" },
-  { initials: "", name: "Shahid Abbas", role: "Operations Manager", photo: "/images/pic2.png" },
-  { initials: "", name: "Salman Javed", role: "Account Officer", photo: "/images/pic5.jpeg" },
-  { initials: "", name: "Muhammad Ashraf", role: "Marketing Exective", photo: "/images/pic6.jpeg" }, 
-  { initials: "", name: "Muhammad Tariq", role: "Recovery Officer", photo: "/images/pic7.png" },
-  { initials: "", name: "Touseeq Haider", role: "Professional Sheff", photo: "/images/cook.jpeg" },
+  { name: "Awais Shaukat", role: "Exective Director", photo: "/images/awais.jpeg" },
+  { name: "Major Shuakat Ali(R)", role: "Chief Exective Officer", photo: "/images/major.jpeg" },
+  { name: "Azhar Hassan", role: "Finance Manager", photo: "/images/azhar.jpeg" },
+  { name: "Shahid Abbas", role: "Operations Manager", photo: "/images/shahid.png" },
+  { name: "Salman Javed", role: "Account Officer", photo: "/images/salman.jpeg" },
+  { name: "Muhammad Ashraf", role: "Marketing Exective", photo: "/images/ashraf.jpeg" }, 
+  { name: "Muhammad Tariq", role: "Recovery Officer", photo: "/images/tariq.png" },
+  { name: "Touseeq Haider", role: "Professional Cheff", photo: "/images/touseeq.jpeg" },
   
 ];
