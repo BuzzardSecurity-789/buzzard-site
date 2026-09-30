@@ -13,7 +13,7 @@ const fieldClass =
 
 const contactIcons = {
   whatsapp: <Link 
-  href="https://wa.me/923450775650"
+  href="https://wa.me/923334054012"
   target="_blank"
   >
   <i className="ri-whatsapp-fill text-[40px] leading-none text-[#25D366]" aria-hidden="true" />
