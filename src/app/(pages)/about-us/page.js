@@ -3,9 +3,9 @@ import React from 'react'
 
 export default function page() {
   return (
-    <div>
-        <WhyBuzzard/>
+    <div>   
         <AboutUs/>
+        <WhyBuzzard/>
     </div>
   )
 }
