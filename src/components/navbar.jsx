@@ -30,12 +30,7 @@ export default function Navbar() {
       </div>
 
       <div className="hidden items-center gap-9 md:flex">
-        <a
-          href={navCta.href}
-          className="cursor-pointer whitespace-nowrap bg-gradient-to-br from-accent-deep to-accent px-[26px] py-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-white no-underline shadow-[0_6px_20px_rgba(46,64,73,0.35)] transition hover:brightness-110"
-        >
-          {navCta.label}
-        </a>
+        
         {navLinks.map((link) => (
           <a
             key={link.label}
@@ -45,6 +40,13 @@ export default function Navbar() {
             {link.label}
           </a>
         ))}
+        <Link
+          href={navCta.href}
+          className="cursor-pointer whitespace-nowrap bg-gradient-to-br from-accent-deep to-accent px-[26px] py-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-white no-underline shadow-[0_6px_20px_rgba(46,64,73,0.35)] transition hover:brightness-110"
+        >
+          {navCta.label}
+        </Link>
+        
       </div>
 
       <button

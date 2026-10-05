@@ -2,7 +2,6 @@ import {
   Hero,
   ClientsMarquee,
   Process,
-  WhyBuzzard,
   Testimonials,
   Industries,
   Satisfaction,
@@ -12,10 +11,9 @@ import {
 export default function Home() {
   return (
     <>
-       <Hero />
+      <Hero />
       <ClientsMarquee />    
       <Process />
-      <WhyBuzzard />
       <Testimonials />
       <Industries />
       <Satisfaction />    

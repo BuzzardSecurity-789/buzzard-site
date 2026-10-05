@@ -10,3 +10,5 @@ export { default as Satisfaction } from "./satisfaction";
 export { default as Team } from "./team";
 export { default as Contact } from "./contact";
 export { default as CtaBanner } from "./ctaBanner";
+export { default as AboutUs } from "./aboutUs";
+export { default as QuotationForm } from "./quotationForm";
