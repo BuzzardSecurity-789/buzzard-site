@@ -17,28 +17,17 @@ export const footerColumns = [
   {
     heading: "Services",
     links: [
-      { label: "Armed Guards", href: "#services" },
-      { label: "VIP Protection", href: "#services" },
-      { label: "Residential", href: "#services" },
-      { label: "Buildings", href: "#services" },
+      { label: "Armed Guards", href: "/services" },
+      { label: "VIP Protection", href: "/services" },
+      { label: "Residential", href: "/services" },
+      { label: "Buildings", href: "/services" },
     ],
   },
   {
     heading: "Company",
     links: [
-      { label: "About Us", href: "#vision" },
-      { label: "Our Team", href: "#team" },
-      { label: "Careers", href: "#" },
-      { label: "News", href: "#" },
-    ],
-  },
-  {
-    heading: "Legal",
-    links: [
-      { label: "Privacy Policy", href: "#" },
-      { label: "Terms of Service", href: "#" },
-      { label: "Licensing", href: "#" },
-      { label: "Compliance", href: "#" },
+      { label: "About Us", href: "/about-us" },
+      { label: "Our Team", href: "/team" },
     ],
   },
 ];

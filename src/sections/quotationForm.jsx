@@ -1,0 +1,124 @@
+"use client";
+
+import { useState } from "react";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { enquirySchema } from "@/lib/enquirySchema";
+import { sendEnquiry } from "@/actions/sendEnquiry";
+import { serviceOptions, contactForm } from "@/content/contacts";
+
+const fieldClass =
+  "w-full min-w-0 border border-accent-deep/[0.15] bg-mist px-[18px] py-[15px] font-sans text-[14px] text-body outline-none transition focus:border-accent focus:bg-white";
+
+function Field({ label, error, children }) {
+  return (
+    <div className="flex min-w-0 flex-col gap-2">
+      <label className="text-[15px] uppercase tracking-[0.1em] text-muted-2">{label}</label>
+      {children}
+      {error && <span className="text-[12px] text-[#c0392b]">{error}</span>}
+    </div>
+  );
+}
+
+export default function ContactForm() {
+  const [sent, setSent] = useState(false);
+  const [serverError, setServerError] = useState("");
+
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors, isSubmitting },
+  } = useForm({ resolver: zodResolver(enquirySchema) });
+
+  async function onSubmit(data) {
+    setServerError("");
+    const res = await sendEnquiry(data);
+    if (res.ok) {
+      setSent(true);
+      reset();
+    } else {
+      setServerError(res.error || contactForm.fallbackError);
+    }
+  }
+
+  return (
+    <div className="mx-auto flex w-full min-w-0 max-w-[720px] flex-col gap-[18px] px-6 py-12 md:px-14">
+      {sent ? (
+        <div className="flex flex-col items-start gap-3.5 border border-accent-deep/[0.15] bg-mist px-6 py-10 sm:px-10 sm:py-12">
+          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-accent-deep to-accent text-[20px] text-white">
+            <i className="ri-check-line" aria-hidden="true" />
+          </span>
+          <h3 className="font-serif text-[26px] font-normal text-ink">{contactForm.success.title}</h3>
+          <p className="text-[14px] text-muted">{contactForm.success.body}</p>
+          <button
+            onClick={() => setSent(false)}
+            className="cursor-pointer text-[13px] text-accent-deep underline"
+          >
+            {contactForm.success.again}
+          </button>
+        </div>
+      ) : (
+        <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-[18px]" noValidate>
+          <div className="grid grid-cols-1 gap-[18px] sm:grid-cols-2">
+            <Field label={contactForm.fields.firstName.label} error={errors.firstName?.message}>
+              <input
+                type="text"
+                placeholder={contactForm.fields.firstName.placeholder}
+                className={fieldClass}
+                {...register("firstName")}
+              />
+            </Field>
+            <Field label={contactForm.fields.lastName.label} error={errors.lastName?.message}>
+              <input
+                type="text"
+                placeholder={contactForm.fields.lastName.placeholder}
+                className={fieldClass}
+                {...register("lastName")}
+              />
+            </Field>
+          </div>
+
+          <Field label={contactForm.fields.email.label} error={errors.email?.message}>
+            <input
+              type="email"
+              placeholder={contactForm.fields.email.placeholder}
+              className={fieldClass}
+              {...register("email")}
+            />
+          </Field>
+
+          <Field label={contactForm.fields.service.label} error={errors.service?.message}>
+            <select className={fieldClass} defaultValue={serviceOptions[0]} {...register("service")}>
+              {serviceOptions.map((opt) => (
+                <option key={opt} value={opt}>
+                  {opt}
+                </option>
+              ))}
+            </select>
+          </Field>
+
+          <Field label={contactForm.fields.message.label} error={errors.message?.message}>
+            <textarea
+              rows={4}
+              placeholder={contactForm.fields.message.placeholder}
+              className={`${fieldClass} resize-none`}
+              {...register("message")}
+            />
+          </Field>
+
+          {serverError && <p className="text-[13px] text-[#c0392b]">{serverError}</p>}
+
+          <button
+            type="submit"
+            disabled={isSubmitting}
+            className="w-full cursor-pointer bg-gradient-to-br from-accent-deep to-accent px-9 py-[17px] text-[13px] font-semibold uppercase tracking-[0.1em] text-white shadow-[0_8px_26px_rgba(46,64,73,0.35)] transition hover:-translate-y-0.5 hover:brightness-110 disabled:opacity-60 sm:w-auto sm:self-start"
+          >
+            {isSubmitting ? contactForm.submittingLabel : contactForm.submitLabel}
+          </button>
+          <p className="mt-0.5 text-[12px] text-muted-2">{contactForm.footnote}</p>
+        </form>
+      )}
+    </div>
+  );
+}

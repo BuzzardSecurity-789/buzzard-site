@@ -10,6 +10,7 @@ export const navBrand = {
 export const navLinks = [
   { label: "Services", href: "/services" },
   { label: "Team", href: "/team" },
+  { label: "About Us", href: "/about-us" },
   { label: "Contact", href: "/contact" },
 ];
 

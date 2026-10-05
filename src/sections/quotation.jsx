@@ -25,9 +25,7 @@ export default function Quotation() {
         <div className="relative z-[1] grid grid-cols-[1.35fr_1fr] grid-rows-[200px_160px] gap-4">
           {photos.map((p,idx) => (
             <div
-              key={idx}
-
-              
+              key={idx}      
               className="relative overflow-hidden rounded-[22px] shadow-[0_18px_44px_rgba(28,43,51,0.14)]"
             >
               <Image
@@ -68,12 +66,6 @@ export default function Quotation() {
             </div>
           ))}
         </div>
-        <a
-          href={quotation.cta.href}
-          className="inline-block bg-gradient-to-br from-accent-deep to-accent px-9 py-4 text-[13px] font-semibold uppercase tracking-[0.1em] text-white no-underline shadow-[0_10px_30px_rgba(46,64,73,0.28)] transition hover:-translate-y-0.5 hover:brightness-110"
-        >
-          {quotation.cta.label}
-        </a>
       </div>
     </section>
   );
