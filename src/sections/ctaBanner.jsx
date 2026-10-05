@@ -1,4 +1,5 @@
 import { ctaBanner } from "@/content/ctaBanner";
+import Link from "next/link";
 
 export default function CtaBanner() {
   const tel = ctaBanner.phone.replace(/[^+\d]/g, "");
@@ -33,12 +34,12 @@ export default function CtaBanner() {
           >
             {ctaBanner.primaryCta.label}
           </a>
-          <a
+          <Link
             href={`tel:${tel}`}
             className="flex items-center gap-2.5 pl-1 text-[14px] tracking-[0.06em] text-white/[0.78] no-underline transition-colors hover:text-white"
           >
             {ctaBanner.callPrefix} {ctaBanner.phone} →
-          </a>
+          </Link>
         </div>
       </div>
     </section>

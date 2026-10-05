@@ -17,7 +17,7 @@ export const process = [
   {
     num: "03",
     title: "Tailored Plan",
-    body: "You receive a clear, itemised protection plan and quotation — no packages, no jargon.",
+    body: "You receive a clear, itemizes protection plan and quotation — no packages, no jargon.",
   },
   {
     num: "04",

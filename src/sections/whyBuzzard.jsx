@@ -3,14 +3,14 @@ import { whys, whysHeading } from "@/content/whys";
 
 export default function WhyBuzzard() {
   return (
-    <section className="relative overflow-hidden bg-ink px-6 py-24 md:px-14 md:py-[130px]">
+    <section className="relative overflow-hidden bg-ink px-6 py-24 md:px-14 md:py-20">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_55%_at_50%_0%,rgba(78,116,132,0.22)_0%,transparent_70%)]"
       />
       <div className="relative">
-        <div className="mb-[70px] text-center">
-          <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent">{whysHeading.eyebrow}</p>
+        <div className="mb-17.5 text-center">
+          <p className="mb-4.5 text-[11px] uppercase tracking-[0.24em] text-accent">{whysHeading.eyebrow}</p>
           <h2 className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-white">
             {whysHeading.title}
           </h2>
