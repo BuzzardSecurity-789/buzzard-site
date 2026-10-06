@@ -12,20 +12,6 @@ export default function aboutUs() {
       />
 
       <div className="text-white flex flex-col gap-5 text-base md:text-lg flex-1 min-w-0">
-<<<<<<< HEAD
-        <h1 className="text-extrabold text-3xl sm:text-4xl md:text-5xl text-white">Message From The CEO</h1>
-
-        <p>
-          Protecting People. Securing Assets. Building Trust. Welcome to Buzzard
-          Security (Pvt.) Limited. At Buzzard Security, we understand that
-          effective security is built on professional people, disciplined
-          operations, constant vigilance, and a clear understanding of risk. Our
-          responsibility goes beyond simply providing guards—we provide security
-          solutions designed to protect people, property, events, and
-          organizational interests. We provide armed and unarmed security
-          personnel, event security, and executive protection services, tailored
-          to the specific requirements of our clients. Every assignment begins
-=======
         <h1 className="font-extrabold text-3xl sm:text-4xl md:text-5xl text-white">Message From The CEO</h1>
 
         <p>
@@ -38,7 +24,6 @@ export default function aboutUs() {
           organizational interests. We provide armed and unarmed security
           personnel, event security, and executive protection services, tailored
           to the specific requirements of our clients. Every assignment begins 
->>>>>>> develop
           with understanding the environment, identifying potential risks,
           defining responsibilities, and deploying the appropriate level of
           security. Our armed and unarmed guards are deployed for residential,
@@ -57,12 +42,7 @@ export default function aboutUs() {
           Protection is based on advance planning, risk assessment, professional
           conduct, situational awareness, secure movement, and close
           coordination with the client and relevant stakeholders. At Buzzard
-<<<<<<< HEAD
-          Security, we believe that every client has unique security
-          requirements. Our approach is therefore based on risk assessment,
-=======
           Security, we believe that every client has <span className="font-extrabold">unique security requirements</span>. Our approach is therefore based on risk assessment,
->>>>>>> develop
           trained personnel, effective supervision, clearly defined SOPs, and
           continuous monitoring. We maintain accountability throughout our
           operations and continuously seek to improve the quality and

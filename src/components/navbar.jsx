@@ -42,11 +42,7 @@ export default function Navbar() {
         ))}
         <Link
           href={navCta.href}
-<<<<<<< HEAD
-          className="cursor-pointer whitespace-nowrap bg-gradient-to-br from-accent-deep to-accent px-[26px] py-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-white no-underline shadow-[0_6px_20px_rgba(46,64,73,0.35)] transition hover:brightness-110"
-=======
           className="cursor-pointer whitespace-nowrap bg-linear-to-br from-accent-deep to-accent px-6.5 py-3 text-[12px] font-semibold uppercase tracking-widest text-white no-underline shadow-[0_6px_20px_rgba(46,64,73,0.35)] transition hover:brightness-110"
->>>>>>> develop
         >
           {navCta.label}
         </Link>
