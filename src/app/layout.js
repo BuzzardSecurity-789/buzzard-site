@@ -26,6 +26,9 @@ export const metadata = {
   title: "Buzzard Security (Pvt) Ltd — Elite Protection Services",
   description:
     "Discreet, world-class protection for banks, private residences, commercial properties, and VIP individuals. Trusted, fully licensed, and available around the clock.",
+    icons:{
+      icon:'/images/logo.png'
+    }
 };
 
 export default function RootLayout({ children }) {
