@@ -3,6 +3,7 @@
 import nodemailer from "nodemailer";
 import { enquirySchema } from "@/lib/enquirySchema";
 
+
 export async function sendEnquiry(data) {
 
   const parsed = enquirySchema.safeParse(data);
@@ -15,22 +16,20 @@ export async function sendEnquiry(data) {
     };
   }
 
-  const to = process.env.CONTACT_EMAIL || "hasnainjaved508@gmail.com";
-  const { firstName, lastName, email, service, message } = parsed.data;
+  const to = process.env.EMAIL_TO;
+  const { firstName, lastName, email,number, service, message } = parsed.data;
 
   try {
-    // Gmail SMTP. GMAIL_USER = your gmail address,
-    // GMAIL_APP_PASSWORD = a 16-char App Password (NOT your login password).
     const transporter = nodemailer.createTransport({
       service: "gmail",
       auth: {
-        user: process.env.GMAIL_USER,
-        pass: process.env.GMAIL_APP_PASSWORD,
+        user: process.env.EMAIL_USER,
+        pass: process.env.EMAIL_PASS,
       },
     });
 
     await transporter.sendMail({
-      from: `"Buzzard Security" <${process.env.GMAIL_USER}>`,
+      from: `"Buzzard Security" <${process.env.EMAIL_USER}>`,
       to,
       replyTo: email,
       subject: `New enquiry: ${service} — ${firstName} ${lastName}`,
@@ -46,6 +45,7 @@ export async function sendEnquiry(data) {
         <h2>New enquiry</h2>
         <p><strong>Name:</strong> ${firstName} ${lastName}</p>
         <p><strong>Email:</strong> ${email}</p>
+        <p><strong>Email:</strong> ${number}</p>
         <p><strong>Service:</strong> ${service}</p>
         <p><strong>Message:</strong></p>
         <p>${message.replace(/\n/g, "<br>")}</p>

@@ -9,6 +9,7 @@ export const contactForm = {
     firstName: { label: "First Name", placeholder: "Marcus" },
     lastName: { label: "Last Name", placeholder: "Harlow" },
     email: { label: "Email Address", placeholder: "you@company.com" },
+    number: { label: "Phone Number", placeholder: "+92..." },
     service: { label: "Service Needed" },
     message: { label: "Message", placeholder: "Describe your security needs briefly..." },
   },
@@ -18,7 +19,7 @@ export const contactForm = {
   fallbackError: "Something went wrong.",
   success: {
     title: "Enquiry sent",
-    body: "Thank you — our team will reply within 1 hour.",
+    body: "Thank you — Our team will reply shortly.",
     again: "Send another enquiry",
   },
 };
