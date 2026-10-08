@@ -23,12 +23,36 @@ const hanken = Hanken_Grotesk({
 });
 
 export const metadata = {
-  title: "Buzzard Security (Pvt) Ltd — Elite Protection Services",
+  title: "Security Company in Lahore | Armed Guards & VIP Protection | Buzzard Security",
   description:
-    "Discreet, world-class protection for banks, private residences, commercial properties, and VIP individuals. Trusted, fully licensed, and available around the clock.",
-    icons:{
-      icon:'/images/logo.png'
-    }
+    "Licensed security company in Lahore offering armed guards, VIP protection, and bank, residential, and corporate security. Trained ex-military teams, 24/7 monitoring. Get a free quote in 24 hours.",
+  keywords: [
+    "security company in Lahore",
+    "security guard services Lahore",
+    "armed security guards Lahore",
+    "private security company Pakistan",
+    "security guards for hire Lahore",
+    "best security company in Lahore",
+    "VIP protection services Pakistan",
+    "bodyguard services Lahore",
+    "executive protection Lahore",
+    "residential security services Lahore",
+    "bank security guards Pakistan",
+    "cash-in-transit security Pakistan",
+    "corporate security services Lahore",
+    "event security services Lahore",
+    "construction site security Lahore",
+    "mall security guards Lahore",
+    "24/7 security monitoring Lahore",
+    "office building security guards Lahore",
+    "licensed security company Pakistan",
+    "ex-military security guards Pakistan",
+    "security services quotation Pakistan",
+    "security guard rates in Lahore",
+  ],
+  icons: {
+    icon: "/images/logo.png",
+  },
 };
 
 export default function RootLayout({ children }) {
