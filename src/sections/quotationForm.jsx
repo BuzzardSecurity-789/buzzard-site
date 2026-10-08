@@ -30,6 +30,7 @@ export default function Contact() {
     register,
     handleSubmit,
     reset,
+    setError,
     formState: { errors, isSubmitting },
   } = useForm({ resolver: zodResolver(enquirySchema) });
 
@@ -39,6 +40,8 @@ export default function Contact() {
     if (res.ok) {
       setSent(true);
       reset();
+    } else if (res.fieldErrors?.number?.[0]) {
+      setError("number", { type: "server", message: res.fieldErrors.number[0] });
     } else {
       setServerError(res.error || contactForm.fallbackError);
     }
