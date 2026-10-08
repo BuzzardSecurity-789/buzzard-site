@@ -36,6 +36,7 @@ export async function sendEnquiry(data) {
       text: [
         `Name: ${firstName} ${lastName}`,
         `Email: ${email}`,
+        `Phone Number: ${number}`,
         `Service: ${service}`,
         "",
         "Message:",
@@ -45,7 +46,7 @@ export async function sendEnquiry(data) {
         <h2>New enquiry</h2>
         <p><strong>Name:</strong> ${firstName} ${lastName}</p>
         <p><strong>Email:</strong> ${email}</p>
-        <p><strong>Email:</strong> ${number}</p>
+        <p><strong>Phone Number:</strong> ${number}</p>
         <p><strong>Service:</strong> ${service}</p>
         <p><strong>Message:</strong></p>
         <p>${message.replace(/\n/g, "<br>")}</p>

@@ -95,7 +95,7 @@ export default function Contact() {
             </Field>
             <Field label={contactForm.fields.number.label} error={errors.number?.message}>
               <input
-                type="email"
+                type="tel"
                 placeholder={contactForm.fields.number.placeholder}
                 className={fieldClass}
                 {...register("number")}
