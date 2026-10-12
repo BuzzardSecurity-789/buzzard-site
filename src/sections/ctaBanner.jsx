@@ -5,10 +5,10 @@ export default function CtaBanner() {
   const tel = ctaBanner.phone.replace(/[^+\d]/g, "");
 
   return (
-    <section className="relative overflow-hidden bg-[linear-gradient(125deg,#1C2B33_0%,#2C4049_45%,var(--color-accent-deep)_100%)] px-6 py-24 md:px-14">
+    <section className="relative overflow-hidden  px-6 py-24 md:px-14">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_50%_120%_at_85%_50%,rgba(207,225,232,0.18)_0%,transparent_60%)]"
+        className="pointer-events-none absolute inset-0"
       />
       <div
         aria-hidden="true"

@@ -27,6 +27,14 @@ export const heroSlides = [
     line2: "seconds matter most.",
     body: "Highly trained officers, real-time coordination, and proven protocols — deployed the moment a threat emerges, so you stay one step ahead.",
   },
+  {
+  image: "/images/slide5.jpeg",
+  eyebrow: "Proactive Protection",
+  line1: "Prepared for every",
+  line2: "moment that matters.",
+  body: "Swift action, expert personnel, and coordinated security operations — delivering dependable protection when every second counts.",
+},
+
 ];
 
 export const heroCtas = {

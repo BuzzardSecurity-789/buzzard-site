@@ -37,10 +37,11 @@ export default function Hero() {
                 className="object-cover object-top"
               />
               <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(15,22,26,0.55)_0%,rgba(15,22,26,0.32)_42%,rgba(15,22,26,0.72)_100%)]" />
+
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_75%_at_50%_48%,rgba(15,22,26,0.45)_0%,transparent_70%)]" />
 
               <div className="relative flex w-full max-w-[860px] flex-col items-center justify-center">
-                <p className="mb-[18px] flex items-center gap-2.5 text-center text-[10px] uppercase tracking-[0.24em] text-accent sm:mb-[26px] sm:gap-3.5 sm:text-[11px] sm:tracking-[0.28em]">
+                <p className="mb-[18px] flex items-center gap-2.5 text-center sm:font-bold font-bold text-[16px] uppercase tracking-[0.24em] text-accent sm:mb-[26px] sm:gap-3.5 sm:text-[18px] sm:tracking-[0.28em]">
                   <span className="inline-block h-px w-9 bg-accent" />
                   {slide.eyebrow}
                 </p>
@@ -49,7 +50,7 @@ export default function Hero() {
                   <br />
                   <span className={gradientText}>{slide.line2}</span>
                 </h1>
-                <p className="max-w-[520px] text-sm font-light leading-[1.65] text-white/70 sm:text-base sm:leading-[1.75]">
+                <p className="max-w-[520px] text-lg font-medium leading-[1.65] text-white/70 sm:text-lg sm:leading-[1.75]">
                   {slide.body}
                 </p>
               </div>

@@ -5,7 +5,7 @@ export default function Testimonials() {
   return (
     <section className="bg-white px-6 py-24 md:px-14 md:py-[130px]">
       <div className="mb-[70px] text-center">
-        <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent-deep">{testimonialsHeading.eyebrow}</p>
+        <p className="mb-[18px] text-[15px] font-bold uppercase tracking-[0.24em] text-accent-deep">{testimonialsHeading.eyebrow}</p>
         <h2 className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-ink">
           {testimonialsHeading.title}
         </h2>

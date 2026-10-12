@@ -9,7 +9,7 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="sticky top-0 z-100 flex h-19 items-center justify-between bg-[#122026]/95 px-5 backdrop-blur-[14px] md:px-14">
+    <nav className="z-100 flex h-19 items-center justify-between bg-color-ink px-5 backdrop-blur-[14px] md:px-14">
       <div className="flex items-center gap-3 md:gap-3.5">
         <Link href="/">
         <Image
@@ -35,7 +35,7 @@ export default function Navbar() {
           <Link
             key={link.label}
             href={link.href}
-            className="text-[12px] font-normal uppercase tracking-[0.12em] text-white/66 no-underline transition-colors hover:text-white"
+            className="text-[14px] font-medium uppercase tracking-[0.12em] text-white/66 no-underline transition-colors hover:text-white"
           >
             {link.label}
           </Link>
