@@ -34,9 +34,9 @@ export default function Footer() {
 
         {footerColumns.map((col) => (
           <div key={col.heading}>
-            <h4 className="mb-5.5 font-sans text-[11px] font-normal uppercase tracking-[0.16em] text-white/40">
+            <p className="mb-5.5 font-sans text-[11px] font-normal uppercase tracking-[0.16em] text-white/40">
               {col.heading}
-            </h4>
+            </p>
 
             <div className="flex flex-col gap-[13px]">
               {col.links.map((link) => (

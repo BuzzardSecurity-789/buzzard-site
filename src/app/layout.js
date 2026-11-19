@@ -1,10 +1,11 @@
 import { Cormorant_Garamond, Hanken_Grotesk } from "next/font/google";
-import "remixicon/fonts/remixicon.css";
 import "./globals.css";
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
+import JsonLd from "@/components/jsonLd";
 import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next"
+import { SpeedInsights } from "@vercel/speed-insights/next";
+import { siteUrl, siteName, defaultSeo, pageMetadata, organizationJsonLd } from "@/content/seo";
 
 
 const cormorant = Cormorant_Garamond({
@@ -22,10 +23,18 @@ const hanken = Hanken_Grotesk({
   display: "swap",
 });
 
+const base = pageMetadata({ ...defaultSeo, path: "/" });
+
 export const metadata = {
-  title: "Security Company in Lahore | Armed Guards & VIP Protection | Buzzard Security",
-  description:
-    "Licensed security company in Lahore offering armed guards, VIP protection, and bank, residential, and corporate security. Trained ex-military teams, 24/7 monitoring. Get a free quote in 24 hours.",
+  ...base,
+  metadataBase: new URL(siteUrl),
+  title: { default: defaultSeo.title, template: "%s | Buzzard Security" },
+  applicationName: siteName,
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  },
   keywords: [
     "security company in Lahore",
     "security guard services Lahore",
@@ -52,6 +61,7 @@ export const metadata = {
   ],
   icons: {
     icon: "/images/logo.png",
+    apple: "/images/logo.png",
   },
 };
 
@@ -59,6 +69,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${cormorant.variable} ${hanken.variable} scroll-smooth`}>
       <body className="overflow-x-hidden bg-ink font-sans font-light text-body antialiased">
+        <JsonLd data={organizationJsonLd} />
         <Navbar />
         <main>{children}</main>
         <Footer />

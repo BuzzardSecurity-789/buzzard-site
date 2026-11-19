@@ -50,9 +50,9 @@ export default function Quotation() {
           <span className="inline-block h-px w-[26px] bg-accent-deep" />
           {quotation.eyebrow}
         </p>
-        <h2 className="mb-[26px] font-serif text-[clamp(38px,4vw,58px)] font-light leading-[1.1] tracking-[-0.01em] text-ink">
+        <h1 className="mb-[26px] font-serif text-[clamp(38px,4vw,58px)] font-light leading-[1.1] tracking-[-0.01em] text-ink">
           {quotation.titleLead} <span className="italic text-accent-deep">{quotation.titleAccent}</span>
-        </h2>
+        </h1>
         <p className="mb-[34px] max-w-[460px] text-[15px] leading-[1.85] text-muted">
           {quotation.body}
         </p>

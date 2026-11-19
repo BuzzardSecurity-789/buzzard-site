@@ -1,11 +1,13 @@
-import { Quotation, QuotationForm } from '@/sections'
-import React from 'react'
+import { Quotation, QuotationForm } from "@/sections";
+import { pageSeo, pageMetadata } from "@/content/seo";
 
-export default function page() {
+export const metadata = pageMetadata(pageSeo.quotation);
+
+export default function Page() {
   return (
-    <div>
-        <Quotation/>
-        <QuotationForm/>
-    </div>
-  )
+    <>
+      <Quotation />
+      <QuotationForm />
+    </>
+  );
 }

@@ -15,7 +15,8 @@ export default function ClientsMarquee() {
              height={100}
              width={200}
              src={item}
-             alt=""
+             alt={`Buzzard Security client logo ${(i % clients.length) + 1}`}
+             aria-hidden={i >= clients.length || undefined}
             />
           ))}
         </div>

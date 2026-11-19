@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { enquirySchema } from "@/lib/enquirySchema";
+import Icon from "@/components/icons";
 import { sendEnquiry } from "@/actions/sendEnquiry";
 import {  serviceOptions,  contactForm } from "@/content/contacts";
 
@@ -14,11 +15,11 @@ const fieldClass =
 
 function Field({ label, error, children }) {
   return (
-    <div className="flex flex-col gap-2">
-      <label className="text-[15px] uppercase tracking-[0.1em] text-muted-2">{label}</label>
+    <label className="flex flex-col gap-2">
+      <span className="text-[15px] uppercase tracking-[0.1em] text-muted-2">{label}</span>
       {children}
       {error && <span className="text-[12px] text-[#c0392b]">{error}</span>}
-    </div>
+    </label>
   );
 }
 
@@ -57,7 +58,7 @@ export default function Contact() {
         {sent ? (
           <div className="flex flex-col items-start gap-3.5 border border-accent-deep/15 bg-mist px-10 py-12">
             <span className="flex h-12 w-12 items-center justify-center rounded-full bg-linear-to-br from-accent-deep to-accent text-[20px] text-white">
-              <i className="ri-check-line" aria-hidden="true" />
+              <Icon name="check" />
             </span>
             <h3 className="font-serif text-[26px] font-normal text-ink">{contactForm.success.title}</h3>
             <p className="text-[14px] text-muted">{contactForm.success.body}</p>

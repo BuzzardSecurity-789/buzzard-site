@@ -26,7 +26,7 @@ export default function WhyBuzzard() {
             >
               <div className="mb-5 font-mono text-[12px] tracking-[0.14em] text-accent">{w.num}</div>
               <h3 className="mb-3 font-serif text-[23px] font-normal text-white">{w.title}</h3>
-              <p className="text-[14px] leading-[1.75] text-white/50">{w.body}</p>
+              <p className="text-[14px] leading-[1.75] text-white/50">{[].concat(w.body).join(" ")}</p>
             </Reveal>
           ))}
         </div>

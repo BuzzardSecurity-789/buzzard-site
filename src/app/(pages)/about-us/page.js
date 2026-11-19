@@ -1,11 +1,13 @@
-import { WhyBuzzard,AboutUs } from '@/sections'
-import React from 'react'
+import { AboutUs, WhyBuzzard } from "@/sections";
+import { pageSeo, pageMetadata } from "@/content/seo";
 
-export default function page() {
+export const metadata = pageMetadata(pageSeo.about);
+
+export default function Page() {
   return (
-    <div>   
-        <AboutUs/>
-        <WhyBuzzard/>
-    </div>
-  )
+    <>
+      <AboutUs />
+      <WhyBuzzard />
+    </>
+  );
 }

@@ -7,9 +7,9 @@ export default function Team() {
     <section id="team" className="bg-mist px-6 py-24 md:px-14 md:py-[130px]">
       <div className="mb-[70px] text-center">
         <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent-deep">{teamHeading.eyebrow}</p>
-        <h2 className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-ink">
+        <h1 className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-ink">
           {teamHeading.title}
-        </h2>
+        </h1>
       </div>
       <div className="mx-auto grid max-w-[1040px] grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {team.map((m, i) => (

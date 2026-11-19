@@ -1,4 +1,4 @@
-const siteUrl = "https://buzzardsecurity.com";
+import { siteUrl } from "@/content/seo";
 
 export default function robots() {
   return {
@@ -7,5 +7,6 @@ export default function robots() {
       allow: "/",
     },
     sitemap: `${siteUrl}/sitemap.xml`,
+    host: siteUrl,
   };
 }

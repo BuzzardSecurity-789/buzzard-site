@@ -1,7 +1,7 @@
 import Reveal from "@/components/reveal";
 import { services, servicesHeading } from "@/content/services";
 
-export default function Services() {
+export default function Services({ Heading = "h2" }) {
   return (
     <section
       id="services"
@@ -9,9 +9,9 @@ export default function Services() {
     >
       <div className="mb-17.5 text-center">
         <p className="mb-4.5 text-[15px] font-bold uppercase tracking-[0.24em] text-accent-deep">{servicesHeading.eyebrow}</p>
-        <h2 className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-ink">
+        <Heading className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-ink">
           {servicesHeading.title}
-        </h2>
+        </Heading>
       </div>
       <div className="mx-auto grid max-w-235 grid-cols-1 gap-6 sm:grid-cols-2">
         {services.map((s, i) => (

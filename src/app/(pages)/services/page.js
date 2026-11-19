@@ -1,10 +1,14 @@
-import { Services } from '@/sections'
-import React from 'react'
+import { Services } from "@/sections";
+import { pageSeo, pageMetadata, servicesJsonLd } from "@/content/seo";
+import JsonLd from "@/components/jsonLd";
 
-export default function page() {
+export const metadata = pageMetadata(pageSeo.services);
+
+export default function Page() {
   return (
-    <div>
-        <Services/>
-    </div>
-  )
+    <>
+      <JsonLd data={servicesJsonLd} />
+      <Services Heading="h1" />
+    </>
+  );
 }

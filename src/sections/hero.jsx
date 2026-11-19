@@ -25,14 +25,18 @@ export default function Hero() {
         pagination={{ clickable: true }}
         className="absolute inset-0 h-full w-full"
       >
-        {heroSlides.map((slide, i) => (
+        {heroSlides.map((slide, i) => {
+          // Only the first slide carries the page's single <h1>.
+          const Heading = i === 0 ? "h1" : "p";
+          return (
           <SwiperSlide key={i}>
             <div className="relative flex h-full w-full items-center justify-center overflow-hidden px-6 pb-16 pt-28 sm:px-10 sm:pb-20 sm:pt-32 md:px-14 md:pb-24 md:pt-36 lg:pb-[180px] lg:pt-[390px]">
               <Image
                 src={slide.image}
-                alt={slide.eyebrow}
+                alt={slide.alt}
                 fill
                 priority={i === 0}
+                quality={70}
                 sizes="100vw"
                 className="object-cover object-top"
               />
@@ -45,18 +49,19 @@ export default function Hero() {
                   <span className="inline-block h-px w-9 bg-accent" />
                   {slide.eyebrow}
                 </p>
-                <h1 className="mb-5 font-serif text-[clamp(34px,8vw,88px)] font-light leading-[1.1] tracking-[-0.015em] text-white sm:mb-7 sm:leading-[1.05]">
+                <Heading className="mb-5 font-serif text-[clamp(34px,8vw,88px)] font-light leading-[1.1] tracking-[-0.015em] text-white sm:mb-7 sm:leading-[1.05]">
                   {slide.line1}
                   <br />
                   <span className={gradientText}>{slide.line2}</span>
-                </h1>
+                </Heading>
                 <p className="max-w-[520px] text-lg font-medium leading-[1.65] text-white/70 sm:text-lg sm:leading-[1.75]">
                   {slide.body}
                 </p>
               </div>
             </div>
           </SwiperSlide>
-        ))}
+          );
+        })}
       </Swiper>
 
       <div

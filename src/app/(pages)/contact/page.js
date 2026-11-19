@@ -1,10 +1,12 @@
-import { Contact } from '@/sections'
-import React from 'react'
+import { Contact } from "@/sections";
+import { pageSeo, pageMetadata } from "@/content/seo";
 
-export default function page() {
+export const metadata = pageMetadata(pageSeo.contact);
+
+export default function Page() {
   return (
-    <div>
-        <Contact/>
-    </div>
-  )
+    <>
+      <Contact />
+    </>
+  );
 }

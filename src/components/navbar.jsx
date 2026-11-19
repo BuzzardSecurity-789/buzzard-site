@@ -11,7 +11,7 @@ export default function Navbar() {
   return (
     <nav className="z-100 flex h-19 items-center justify-between bg-color-ink px-5 backdrop-blur-[14px] md:px-14">
       <div className="flex items-center gap-3 md:gap-3.5">
-        <Link href="/">
+        <Link href="/" aria-label="Buzzard Security home">
         <Image
           src={navBrand.logo.src}
           alt={navBrand.logo.alt}
@@ -21,12 +21,12 @@ export default function Navbar() {
           className="h-11 w-11 shrink-0 rounded-full  object-cover md:h-16 md:w-16"
         />
         </Link>
-        <span className="font-serif text-base font-semibold uppercase tracking-[0.14em] text-white sm:text-lg md:text-[23px]">
+        <Link href="/" className="font-serif text-base font-semibold uppercase tracking-[0.14em] text-white no-underline sm:text-lg md:text-[23px]">
           {navBrand.nameLead} <span className="font-normal">{navBrand.nameTrail}</span>{" "}
           <span className="hidden text-[0.78em] font-normal tracking-[0.14em] sm:inline">
             {navBrand.suffix}
           </span>
-        </span>
+        </Link>
       </div>
 
       <div className="hidden items-center gap-9 md:flex">
@@ -73,13 +73,13 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
-          <a
+          <Link
             href={navCta.href}
             onClick={() => setMenuOpen(false)}
             className="mt-2 cursor-pointer whitespace-nowrap bg-linear-to-br from-accent-deep to-accent px-6 py-3 text-center text-[12px] font-semibold uppercase tracking-widest text-white no-underline shadow-[0_6px_20px_rgba(46,64,73,0.35)] transition hover:brightness-110"
           >
             {navCta.label}
-          </a>
+          </Link>
         </div>
       )}
     </nav>

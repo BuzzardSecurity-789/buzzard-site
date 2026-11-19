@@ -1,7 +1,9 @@
 import {
   Hero,
   ClientsMarquee,
+  Services,
   Process,
+  WhyBuzzard,
   Testimonials,
   Industries,
   Satisfaction,
@@ -12,11 +14,13 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <ClientsMarquee />    
+      <ClientsMarquee />
+      <Services />
       <Process />
+      <WhyBuzzard />
       <Testimonials />
       <Industries />
-      <Satisfaction />    
+      <Satisfaction />
       <CtaBanner />
     </>
   );

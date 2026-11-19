@@ -2,10 +2,10 @@ import React from "react";
 import Image from "next/image";
 export default function aboutUs() {
   return (
-    <div className="flex flex-col lg:flex-row gap-5 items-center lg:items-start justify-center px-6 py-24 md:px-14 md:py-[130px]">
+    <section className="flex flex-col lg:flex-row gap-5 items-center lg:items-start justify-center px-6 py-24 md:px-14 md:py-[130px]">
       <Image
         src="/images/major-sab.jpeg"
-        alt=""
+        alt="Major Shuakat Ali (R), CEO of Buzzard Security (Pvt.) Limited"
         height={500}
         width={500}
         className="w-full max-w-[500px] h-auto shrink-0"
@@ -54,10 +54,10 @@ export default function aboutUs() {
         </p>
 
         <div className="flex flex-col">
-          <h1 className="text-xl md:text-2xl text-bold">Major Shuakat Ali(R)</h1>
-          <h2 className="text-xl md:text-2xl text-bold">Chief Executive Officer Buzzard Security (Pvt.) Limited</h2>
+          <p className="text-xl md:text-2xl">Major Shuakat Ali(R)</p>
+          <p className="text-xl md:text-2xl">Chief Executive Officer Buzzard Security (Pvt.) Limited</p>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

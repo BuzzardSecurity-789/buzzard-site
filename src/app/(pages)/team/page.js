@@ -1,10 +1,12 @@
-import { Team } from '@/sections'
-import React from 'react'
+import { Team } from "@/sections";
+import { pageSeo, pageMetadata } from "@/content/seo";
 
-export default function page() {
+export const metadata = pageMetadata(pageSeo.team);
+
+export default function Page() {
   return (
-    <div>
-        <Team/>
-    </div>
-  )
+    <>
+      <Team />
+    </>
+  );
 }
