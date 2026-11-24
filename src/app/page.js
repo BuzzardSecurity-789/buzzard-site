@@ -1,7 +1,6 @@
 import {
   Hero,
   ClientsMarquee,
-  Services,
   Process,
   WhyBuzzard,
   Testimonials,
@@ -15,7 +14,7 @@ export default function Home() {
     <>
       <Hero />
       <ClientsMarquee />
-      <Services />
+     
       <Process />
       <WhyBuzzard />
       <Testimonials />

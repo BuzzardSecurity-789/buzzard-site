@@ -2,13 +2,13 @@ import React from "react";
 import Image from "next/image";
 export default function aboutUs() {
   return (
-    <section className="flex flex-col lg:flex-row gap-5 items-center lg:items-start justify-center px-6 py-24 md:px-14 md:py-[130px]">
+    <section className="flex flex-col lg:flex-row gap-5 items-center lg:items-start justify-center px-6 py-24 md:px-14 md:py-32.5">
       <Image
         src="/images/major-sab.jpeg"
         alt="Major Shuakat Ali (R), CEO of Buzzard Security (Pvt.) Limited"
         height={500}
         width={500}
-        className="w-full max-w-[500px] h-auto shrink-0"
+        className="w-full max-w-125 h-auto shrink-0"
       />
 
       <div className="text-white flex flex-col gap-5 text-base md:text-lg flex-1 min-w-0">

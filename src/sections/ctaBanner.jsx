@@ -2,6 +2,7 @@ import { ctaBanner } from "@/content/ctaBanner";
 import Link from "next/link";
 
 export default function CtaBanner() {
+  
   const tel = ctaBanner.phone.replace(/[^+\d]/g, "");
 
   return (

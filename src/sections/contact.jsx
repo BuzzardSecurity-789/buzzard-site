@@ -1,22 +1,23 @@
 import { contacts, contactContent } from "@/content/contacts";
 import Image from "next/image";
 import Icon from "@/components/icons";
+import Link from "next/link";
 
 const contactIcons = {
   whatsapp: (
-    <a
+    <Link
       href="https://wa.me/923334054012"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Buzzard Security on WhatsApp"
     >
       <Icon name="whatsapp" className="text-[40px] text-[#25D366]" />
-    </a>
+    </Link>
   ),
   gmail: (
-    <a href="mailto:buzzardlahore@gmail.com" aria-label="Email Buzzard Security">
+    <Link href="mailto:buzzardlahore@gmail.com" aria-label="Email Buzzard Security">
       <Image src="/images/gmail.webp" height={50} width={40} alt="" />
-    </a>
+    </Link>
   ),
   headOffice: (
     <Image src="/images/headOffice.png" height={50} width={60} alt="" />
@@ -63,7 +64,7 @@ export default function Contact() {
                 </strong>
                 <span className="text-[15px]">{ct.value}</span>
                 {ct.mapUrl && (
-                  <a
+                  <Link
                     href={ct.mapUrl}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -71,7 +72,7 @@ export default function Contact() {
                   >
                     <Icon name="mapPin" />
                     {ct.mapLabel}
-                  </a>
+                  </Link>
                 )}
               </div>
             </div>
