@@ -1,24 +1,25 @@
+import Image from "next/image";
 import { clients, clientsHeading } from "@/content/clients";
-import Image from "next/image"
+
 export default function ClientsMarquee() {
-  
   return (
-    <section className="overflow-hidden border-b border-accent-deep/10 bg-mist px-6 py-[52px] md:px-14">
-      <p className="mb-8.5 text-center text-lg font-bold uppercase tracking-[0.22em] text-muted-2">
-        {clientsHeading}
-      </p>
-      <div className="relative overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)] [-webkit-mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)]">
-        <div className="flex w-max items-center gap-[72px] animate-marquee">
-          {[...clients,...clients,...clients].map((item, i) => (
-            <Image
-             key={i}
-             height={100}
-             width={200}
-             src={item}
-             alt={`Buzzard Security client logo ${(i % clients.length) + 1}`}
-             aria-hidden={i >= clients.length || undefined}
-            />
-          ))}
+    <section className="border-y border-line bg-bg-2 py-12">
+      <div className="mx-auto w-[min(1200px,92%)]">
+        <p className="mb-7 text-center font-mono text-[11px] uppercase tracking-[0.2em] text-dim">{clientsHeading}</p>
+        <div className="mask-fade-x group overflow-hidden">
+          <div className="flex w-max animate-marquee items-center gap-18 group-hover:[animation-play-state:paused]">
+            {[...clients, ...clients, ...clients, ...clients].map((src, i) => (
+              <Image
+                key={i}
+                src={src}
+                width={160}
+                height={60}
+                alt={`Buzzard Security client logo ${(i % clients.length) + 1}`}
+                aria-hidden={i >= clients.length || undefined}
+                className="h-10 w-auto opacity-45 brightness-0 invert transition-opacity hover:opacity-100"
+              />
+            ))}
+          </div>
         </div>
       </div>
     </section>

@@ -40,7 +40,6 @@ export default function Reveal({
   delay = 0,
   duration = 0.6,
   className = "",
-  style,
   id,
   as = "div",
 }) {
@@ -50,7 +49,6 @@ export default function Reveal({
     <MotionTag
       id={id}
       className={className}
-      style={style}
       variants={variants[variant] || variants.rise}
       initial="hidden"
       whileInView="show"

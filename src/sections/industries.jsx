@@ -1,31 +1,28 @@
-import Reveal from "@/components/reveal";
 import { industries, industriesHeading } from "@/content/industries";
+import { Icon, Reveal, SectionHeading } from "@/components";
 
 export default function Industries() {
   return (
-    <section className="bg-[linear-gradient(180deg,#F1F4F5_0%,#EEF1F2_100%)] px-6 py-24 md:px-14 md:py-32.5">
-      <div className="mb-17.5 text-center">
-        <p className="mb-4.5 text-[15px] font-bold uppercase tracking-[0.24em] text-accent-deep">{industriesHeading.eyebrow}</p>
-        <h2 className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-ink">
-          {industriesHeading.title}
-        </h2>
-      </div>
-      <div className="mx-auto grid max-w-280 grid-cols-1 gap-5.5 sm:grid-cols-2 lg:grid-cols-3">
-        {industries.map((ind, i) => (
-          <Reveal
-            key={ind.title}
-            variant="slideR"
-            duration={0.7}
-            delay={i * 0.1}
-            className="relative flex items-center gap-5 overflow-hidden border border-accent-deep/12 bg-white px-8.5 py-9.5 transition hover:border-accent hover:shadow-[0_16px_40px_rgba(46,64,73,0.08)]"
-          >
-            <div className="h-11.5 w-1 shrink-0 rounded bg-[linear-gradient(180deg,var(--color-accent-deep),var(--color-accent))]" />
-            <div>
-              <h3 className="mb-1 font-serif text-[22px] font-normal text-ink">{ind.title}</h3>
-              <p className="text-[14.5px] font-medium leading-[1.6] text-muted">{ind.body}</p>
-            </div>
-          </Reveal>
-        ))}
+    <section className="bg-light py-[clamp(4.5rem,9vw,7.5rem)] text-ink">
+      <div className="mx-auto w-[min(1200px,92%)]">
+        <SectionHeading {...industriesHeading} center light />
+        <div className="grid gap-4.5 sm:grid-cols-2 lg:grid-cols-3">
+          {industries.map((ind, i) => (
+            <Reveal
+              key={ind.title}
+              delay={i * 0.06}
+              className="flex items-start gap-4.5 rounded-[20px] border border-light-2 bg-white p-6.5 transition duration-300 hover:-translate-y-0.75 hover:shadow-lift"
+            >
+              <div className="grid size-13 shrink-0 place-items-center rounded-[14px] border border-chip-line bg-chip text-ember">
+                <Icon name={ind.icon} />
+              </div>
+              <div>
+                <h3 className="mb-1 text-lg">{ind.title}</h3>
+                <p className="text-sm text-ink-muted">{ind.body}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
       </div>
     </section>
   );

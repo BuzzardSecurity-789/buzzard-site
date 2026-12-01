@@ -1,25 +1,32 @@
-import { Cormorant_Garamond, Hanken_Grotesk } from "next/font/google";
+import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
+import WhatsappButton from "@/components/whatsappButton";
 import JsonLd from "@/components/jsonLd";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { siteUrl, siteName, defaultSeo, pageMetadata, organizationJsonLd } from "@/content/seo";
 
 
-const cormorant = Cormorant_Garamond({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-space-grotesk",
   display: "swap",
 });
 
-const hanken = Hanken_Grotesk({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  variable: "--font-hanken",
+  weight: ["400", "500", "600"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const jetbrains = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["500"],
+  variable: "--font-jetbrains",
   display: "swap",
 });
 
@@ -67,14 +74,15 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${cormorant.variable} ${hanken.variable} scroll-smooth`}>
-      <body className="overflow-x-hidden bg-ink font-sans font-light text-body antialiased">
+    <html lang="en" className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrains.variable} scroll-smooth`}>
+      <body className="overflow-x-hidden">
         <JsonLd data={organizationJsonLd} />
         <Navbar />
         <main>{children}</main>
         <Footer />
-        <SpeedInsights/>
-        <Analytics/>
+        <WhatsappButton />
+        <SpeedInsights />
+        <Analytics />
       </body>
     </html>
   );

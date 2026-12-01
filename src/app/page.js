@@ -1,11 +1,12 @@
 import {
   Hero,
   ClientsMarquee,
+  ServicesBento,
   Process,
   WhyBuzzard,
-  Testimonials,
   Industries,
-  Satisfaction,
+  Stats,
+  Testimonials,
   CtaBanner,
 } from "@/sections";
 
@@ -14,12 +15,12 @@ export default function Home() {
     <>
       <Hero />
       <ClientsMarquee />
-     
+      <ServicesBento />
       <Process />
       <WhyBuzzard />
-      <Testimonials />
       <Industries />
-      <Satisfaction />
+      <Stats />
+      <Testimonials />
       <CtaBanner />
     </>
   );

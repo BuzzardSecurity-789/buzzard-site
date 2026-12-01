@@ -13,7 +13,7 @@ export const pageSeo = {
   team: {
     title: "Leadership Team – Ex-Military Experts",
     description:
-      "Meet the leadership behind Buzzard Security, led by Major Shuakat Ali (R). Ex-military officers managing armed guards and VIP protection in Lahore.",
+      "Meet the leadership behind Buzzard Security, led by Major Shaukat Ali (R). Ex-military officers managing armed guards and VIP protection in Lahore.",
     path: "/team",
   },
   about: {
@@ -125,7 +125,7 @@ export const organizationJsonLd = {
     opens: "00:00",
     closes: "23:59",
   },
-  founder: { "@type": "Person", name: "Major Shuakat Ali (R)", jobTitle: "Chief Executive Officer" },
+  founder: { "@type": "Person", name: "Major Shaukat Ali (R)", jobTitle: "Chief Executive Officer" },
   contactPoint: {
     "@type": "ContactPoint",
     telephone: "+923334054012",

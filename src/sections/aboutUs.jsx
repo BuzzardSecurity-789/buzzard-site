@@ -1,63 +1,44 @@
-import React from "react";
 import Image from "next/image";
-export default function aboutUs() {
+import { aboutHero, ceo, ceoMessage } from "@/content/about";
+import { Eyebrow, PageHero, Reveal } from "@/components";
+
+export default function AboutUs() {
   return (
-    <section className="flex flex-col lg:flex-row gap-5 items-center lg:items-start justify-center px-6 py-24 md:px-14 md:py-32.5">
-      <Image
-        src="/images/major-sab.jpeg"
-        alt="Major Shuakat Ali (R), CEO of Buzzard Security (Pvt.) Limited"
-        height={500}
-        width={500}
-        className="w-full max-w-125 h-auto shrink-0"
-      />
+    <>
+      <PageHero {...aboutHero} />
+      <section className="pb-[clamp(4.5rem,9vw,7.5rem)] pt-4">
+        <div className="mx-auto grid w-[min(1200px,92%)] grid-cols-1 items-start gap-14 lg:grid-cols-[0.9fr_1.1fr]">
+          <Reveal as="aside" className="overflow-hidden rounded-[28px] border border-line bg-panel lg:sticky lg:top-28">
+            <div className="relative aspect-[4/4.6] bg-linear-160 from-feature to-bg">
+              <Image src={ceo.photo} alt={ceo.photoAlt} fill sizes="(max-width: 1024px) 92vw, 520px" className="object-cover object-top" />
+            </div>
+            <div className="p-6">
+              <strong className="block font-head text-xl">{ceo.name}</strong>
+              <span className="text-[15px] text-muted">{ceo.role}</span>
+            </div>
+          </Reveal>
 
-      <div className="text-white flex flex-col gap-5 text-base md:text-lg flex-1 min-w-0">
-        <h1 className="font-extrabold text-3xl sm:text-4xl md:text-5xl text-white">Message From The CEO</h1>
-
-        <p>
-          <span className="font-extrabold">Protecting People. Securing Assets. Building Trust.</span> Welcome to Buzzard
-          Security (Pvt.) Limited. At Buzzard Security, we understand that
-          effective security is built on professional people, disciplined
-          operations, constant vigilance, and a clear understanding of risk. Our
-          responsibility goes beyond simply providing guards—we provide <span className="font-extrabold">security
-          solutions</span> designed to protect people, property, events, and
-          organizational interests. We provide armed and unarmed security
-          personnel, event security, and executive protection services, tailored
-          to the specific requirements of our clients. Every assignment begins 
-          with understanding the environment, identifying potential risks,
-          defining responsibilities, and deploying the appropriate level of
-          security. Our armed and unarmed guards are deployed for residential,
-          commercial, corporate, industrial, and other security requirements.
-          Our operational focus includes access control, perimeter security,
-          visitor management, surveillance, incident reporting, and maintaining
-          a visible and professional security presence.
-        </p>
-
-        <p>
-          For events and special functions, our teams focus on access
-          management, crowd control, perimeter protection, emergency
-          coordination, and maintaining a safe and orderly environment for
-          guests and organizers. Our executive protection services are designed
-          for individuals who require a higher level of personal security.
-          Protection is based on advance planning, risk assessment, professional
-          conduct, situational awareness, secure movement, and close
-          coordination with the client and relevant stakeholders. At Buzzard
-          Security, we believe that every client has <span className="font-extrabold">unique security requirements</span>. Our approach is therefore based on risk assessment,
-          trained personnel, effective supervision, clearly defined SOPs, and
-          continuous monitoring. We maintain accountability throughout our
-          operations and continuously seek to improve the quality and
-          reliability of our services. Security is ultimately about trust. When
-          a client entrusts us with the safety of their people, property, or
-          reputation, we take that responsibility seriously. Buzzard Security
-          (Pvt.) Limited is committed to providing professional, dependable, and
-          responsive security services—every day, at every assignment.
-        </p>
-
-        <div className="flex flex-col">
-          <p className="text-xl md:text-2xl">Major Shuakat Ali(R)</p>
-          <p className="text-xl md:text-2xl">Chief Executive Officer Buzzard Security (Pvt.) Limited</p>
+          <Reveal as="article" delay={0.1}>
+            <Eyebrow>{ceoMessage.eyebrow}</Eyebrow>
+            <div className="mb-8 mt-6 flex flex-wrap gap-2.5">
+              {ceoMessage.pillars.map((p) => (
+                <span key={p} className="rounded-full border border-accent/25 bg-grad-soft px-4 py-2 font-head text-[15px] font-medium">
+                  {p}
+                </span>
+              ))}
+            </div>
+            {ceoMessage.paragraphs.map((parts, i) => (
+              <p key={i} className="mb-5 text-[17px] text-soft">
+                {parts.map((part, j) => (typeof part === "string" ? part : <strong key={j} className="text-text">{part.strong}</strong>))}
+              </p>
+            ))}
+            <div className="mt-8 border-t border-line pt-6">
+              <strong className="font-head text-xl">{ceo.name}</strong>
+              <span className="block text-[15px] text-muted">{ceo.fullRole}</span>
+            </div>
+          </Reveal>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }

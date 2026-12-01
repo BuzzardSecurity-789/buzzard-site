@@ -2,52 +2,107 @@
 
 @theme {
   /* Palette */
-  --color-accent: #7fa8b8;
-  --color-accent-deep: #4e7484;
-  --color-ink: #1c2b33;
-  --color-body: #29343b;
-  --color-slate: #3a464d;
-  --color-muted: #7c8a91;
-  --color-muted-2: #93a0a7;
-  --color-mist: #f1f4f5;
-  --color-light: #cfe1e8;
+  --color-bg: #050914;
+  --color-bg-2: #091024;
+  --color-panel: #0d1630;
+  --color-panel-2: #13204a;
+  --color-feature: #132555;
+  --color-footer: #05070a;
+  --color-line: rgb(255 255 255 / 0.08);
+  --color-line-2: rgb(255 255 255 / 0.14);
+  --color-text: #e9ecf1;
+  --color-soft: #bac2cf;
+  --color-muted: #8c96a6;
+  --color-dim: #5d6878;
+  --color-faint: #44506a;
+  --color-accent: #4c8dff;
+  --color-ember: #2541e8;
+  --color-gold: #8fc2ff;
+  --color-sky: #7dd3fc;
+  --color-blue: #3b82f6;
+  --color-indigo: #4338ca;
+  --color-light: #f2f5fb;
+  --color-light-2: #e0e7f3;
+  --color-ink: #0b0e14;
+  --color-ink-muted: #5a6170;
+  --color-chip: #e6eeff;
+  --color-chip-line: #bfd3ff;
+  --color-success: #43d464;
+  --color-success-soft: #9be8aa;
+  --color-error: #ff6b6b;
+  --color-whatsapp: #25d366;
 
   /* Type */
-  --font-serif: var(--font-cormorant), serif;
-  --font-sans: var(--font-hanken), sans-serif;
+  --font-head: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), monospace;
+
+  /* Shadows */
+  --shadow-panel: 0 30px 60px -20px rgb(0 0 0 / 0.55);
+  --shadow-btn: 0 10px 30px -10px rgb(59 110 246 / 0.6);
+  --shadow-btn-hover: 0 16px 40px -10px rgb(59 110 246 / 0.75);
+  --shadow-core: 0 0 40px rgb(59 110 246 / 0.6);
+  --shadow-dot: 0 0 12px var(--color-accent);
+  --shadow-lift: 0 20px 40px -20px rgb(11 14 20 / 0.25);
+  --shadow-wa: 0 12px 30px -8px rgb(37 211 102 / 0.6);
 
   /* Animations */
-  --animate-hero-cycle: bz-hero 21s ease-in-out infinite;
-  --animate-dot-cycle: bz-dot 21s ease-in-out infinite;
-  --animate-marquee: bz-slide 26s linear infinite;
+  --animate-marquee: bz-slide 28s linear infinite;
+  --animate-sweep: spin 4s linear infinite;
+  --animate-ping-ring: bz-ring 2s infinite;
 
-  @keyframes bz-hero {
-    0% { opacity: 0; transform: translateY(16px); }
-    3% { opacity: 1; transform: none; }
-    30% { opacity: 1; transform: none; }
-    34% { opacity: 0; transform: translateY(-16px); }
-    100% { opacity: 0; transform: translateY(-16px); }
-  }
-  @keyframes bz-dot {
-    0% { opacity: 0.38; width: 9px; }
-    3% { opacity: 1; width: 30px; }
-    30% { opacity: 1; width: 30px; }
-    34% { opacity: 0.38; width: 9px; }
-    100% { opacity: 0.38; width: 9px; }
-  }
   @keyframes bz-slide {
-    from { transform: translateX(0); }
     to { transform: translateX(-50%); }
+  }
+  @keyframes bz-ring {
+    0% { box-shadow: 0 0 0 0 rgb(67 212 100 / 0.6); }
+    70% { box-shadow: 0 0 0 10px rgb(67 212 100 / 0); }
+    100% { box-shadow: 0 0 0 0 rgb(67 212 100 / 0); }
+  }
+}
+
+/* Brand gradient */
+@utility bg-grad {
+  background-image: linear-gradient(120deg, var(--color-sky) 0%, var(--color-blue) 45%, var(--color-indigo) 100%);
+}
+@utility bg-grad-soft {
+  background-image: linear-gradient(135deg, rgb(76 141 255 / 0.16), rgb(67 56 202 / 0.06));
+}
+@utility text-grad {
+  background-image: linear-gradient(120deg, var(--color-sky) 0%, var(--color-blue) 45%, var(--color-indigo) 100%);
+  background-clip: text;
+  color: transparent;
+}
+
+/* Hero grid lines */
+@utility bg-grid {
+  background-image:
+    linear-gradient(var(--color-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse at 70% 40%, #000 10%, transparent 70%);
+}
+
+/* Soft fade on both edges (marquee) */
+@utility mask-fade-x {
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+
+@layer base {
+  body {
+    @apply bg-bg font-sans leading-relaxed text-text antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-head font-semibold leading-[1.08] tracking-tight;
+  }
+  ::selection {
+    @apply bg-accent/40 text-white;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-hero-cycle,
-  .animate-dot-cycle,
-  .animate-marquee {
+  *, *::before, *::after {
     animation: none !important;
-  }
-  .animate-hero-cycle {
-    opacity: 1 !important;
+    transition: none !important;
   }
 }
