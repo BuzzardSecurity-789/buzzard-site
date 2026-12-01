@@ -1,53 +1,36 @@
 import Image from "next/image";
-import Reveal from "@/components/reveal";
-import { team, teamHeading, portraitPlaceholder } from "@/content/team";
+import { team, teamHeading } from "@/content/team";
+import { PageHero, Reveal } from "@/components";
 
 export default function Team() {
   return (
-    <section id="team" className="bg-mist px-6 py-24 md:px-14 md:py-[130px]">
-      <div className="mb-[70px] text-center">
-        <p className="mb-[18px] text-[11px] uppercase tracking-[0.24em] text-accent-deep">{teamHeading.eyebrow}</p>
-        <h1 className="font-serif text-[clamp(38px,4vw,56px)] font-light leading-[1.1] text-ink">
-          {teamHeading.title}
-        </h1>
-      </div>
-      <div className="mx-auto grid max-w-[1040px] grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {team.map((m, i) => (
-          <Reveal
-            key={m.name}
-            variant="flip"
-            duration={0.8}
-            delay={i * 0.1}
-            className="relative overflow-hidden border border-accent-deep/[0.12] bg-white transition-colors hover:border-accent"
-          >
-            <div className="relative flex h-[220px] items-end overflow-hidden  p-4">
-              {m.photo ? (
+    <>
+      <PageHero {...teamHeading} />
+      <section className="pb-[clamp(4.5rem,9vw,7.5rem)] pt-4">
+        <div className="mx-auto grid w-[min(1200px,92%)] gap-4.5 sm:grid-cols-2 lg:grid-cols-4">
+          {team.map((m, i) => (
+            <Reveal
+              key={m.name}
+              delay={i * 0.06}
+              className="group overflow-hidden rounded-[20px] border border-line bg-panel transition duration-300 hover:-translate-y-1 hover:border-accent/35"
+            >
+              <div className="relative aspect-[4/4.3] overflow-hidden bg-linear-160 from-panel-2 to-bg">
                 <Image
                   src={m.photo}
                   alt={m.name}
                   fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  className="object-cover object-top"
+                  sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 290px"
+                  className="object-cover object-top grayscale-25 transition duration-500 group-hover:scale-105 group-hover:grayscale-0"
                 />
-              ) : (
-                <>
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-0 bg-[repeating-linear-gradient(135deg,rgba(255,255,255,0.04)_0_2px,transparent_2px_20px)]"
-                  />
-                  <span className="relative font-mono text-[9.5px] uppercase tracking-[0.14em] text-white/45">
-                    {portraitPlaceholder}
-                  </span>
-                </>
-              )}
-            </div>
-            <div className="p-6">
-              <h3 className="mb-[5px] font-serif text-[21px] font-normal text-ink">{m.name}</h3>
-              <span className="text-[11.5px] uppercase tracking-[0.08em] text-accent-deep">{m.role}</span>
-            </div>
-          </Reveal>
-        ))}
-      </div>
-    </section>
+              </div>
+              <div className="px-5.5 pb-6 pt-5">
+                <h3 className="text-lg">{m.name}</h3>
+                <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">{m.role}</span>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+    </>
   );
 }

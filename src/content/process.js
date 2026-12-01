@@ -1,5 +1,5 @@
 export const processHeading = {
-  eyebrow: "How We Work",
+  eyebrow: "How we work",
   title: "From first call to full protection.",
 };
 
@@ -7,7 +7,7 @@ export const process = [
   {
     num: "01",
     title: "Consultation",
-    body: "We listen first — understanding your risks, routines, and what matters most to you.",
+    body: "We listen first — understanding your risks, routines and what matters most to you.",
   },
   {
     num: "02",
@@ -17,7 +17,7 @@ export const process = [
   {
     num: "03",
     title: "Tailored Plan",
-    body: "You receive a clear, itemizes protection plan and quotation — no packages, no jargon.",
+    body: "You receive a clear, itemised protection plan and quotation — no packages, no jargon.",
   },
   {
     num: "04",

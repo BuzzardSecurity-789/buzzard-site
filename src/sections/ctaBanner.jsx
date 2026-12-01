@@ -1,47 +1,30 @@
-import { ctaBanner } from "@/content/ctaBanner";
 import Link from "next/link";
+import { ctaBanner } from "@/content/ctaBanner";
+import { phone } from "@/content/contacts";
+import { Button, Eyebrow, Reveal } from "@/components";
 
 export default function CtaBanner() {
-  
-  const tel = ctaBanner.phone.replace(/[^+\d]/g, "");
-
   return (
-    <section className="relative overflow-hidden  px-6 py-24 md:px-14">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute right-[-30px] top-1/2 -translate-y-1/2 select-none font-serif text-[200px] font-semibold leading-none text-white/[0.05] md:text-[360px]"
-      >
-        {ctaBanner.watermark}
-      </div>
-      <div className="relative mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-12">
-        <div className="max-w-[620px]">
-          <p className="mb-[18px] text-[11px] uppercase tracking-[0.26em] text-[#cfe1e8]/85">{ctaBanner.eyebrow}</p>
-          <h2 className="font-serif text-[clamp(34px,4vw,54px)] font-light leading-[1.08] tracking-[-0.01em] text-white">
-            {ctaBanner.titleLead}{" "}
-            <span className="bg-[linear-gradient(105deg,#CFE1E8,#fff)] bg-clip-text italic text-transparent">
-              {ctaBanner.titleAccent}
+    <section className="py-[clamp(4.5rem,9vw,7.5rem)]">
+      <div className="mx-auto w-[min(1200px,92%)]">
+        <Reveal className="grid grid-cols-1 items-center gap-8 overflow-hidden rounded-[32px] border border-accent/25 bg-[radial-gradient(circle_at_85%_20%,rgb(59_110_246/0.35),transparent_45%),linear-gradient(140deg,#0f1f4d,var(--color-bg-2)_60%)] p-[clamp(2.5rem,6vw,4.5rem)] lg:grid-cols-[1.4fr_1fr]">
+          <div>
+            <Eyebrow>{ctaBanner.eyebrow}</Eyebrow>
+            <h2 className="mb-4 mt-3 text-[clamp(2rem,4vw,3.2rem)]">
+              {ctaBanner.title} <span className="text-grad">{ctaBanner.accent}</span>
+            </h2>
+            <p className="max-w-120 text-muted">{ctaBanner.body}</p>
+          </div>
+          <div className="flex flex-col items-start gap-3.5">
+            <Button href={ctaBanner.primaryCta.href}>{ctaBanner.primaryCta.label}</Button>
+            <span className="font-mono text-sm text-muted">
+              {ctaBanner.callPrefix}{" "}
+              <Link href={phone.tel} className="text-text hover:text-accent">
+                {phone.display}
+              </Link>
             </span>
-          </h2>
-          <p className="mt-[18px] max-w-[480px] text-[15px] leading-[1.75] text-white/[0.62]">{ctaBanner.body}</p>
-        </div>
-        <div className="flex flex-col items-start gap-4">
-          <a
-            href={ctaBanner.primaryCta.href}
-            className="whitespace-nowrap bg-[linear-gradient(135deg,#fff,#CFE1E8)] px-11 py-[18px] text-[13px] font-semibold uppercase tracking-[0.1em] text-ink no-underline shadow-[0_14px_40px_rgba(0,0,0,0.3)] transition hover:-translate-y-0.5 hover:brightness-[1.05]"
-          >
-            {ctaBanner.primaryCta.label}
-          </a>
-          <Link
-            href={`tel:${tel}`}
-            className="flex items-center gap-2.5 pl-1 text-[14px] tracking-[0.06em] text-white/[0.78] no-underline transition-colors hover:text-white"
-          >
-            {ctaBanner.callPrefix} {ctaBanner.phone} →
-          </Link>
-        </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

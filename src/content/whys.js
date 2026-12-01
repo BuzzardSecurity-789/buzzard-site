@@ -1,74 +1,38 @@
 export const whysHeading = {
   eyebrow: "Why Buzzard",
-  title: "The difference is in the details.",
+  title: "Discipline you can",
+  accent: "rely on.",
 };
 
-
 export const whys = [
-
   {
-    num: "01",
+    icon: "star",
     title: "Elite Backgrounds",
-    body: "Every agent comes from a verified military or law enforcement career, bringing real operational experience to your protection.",
+    body: "Every agent comes from a verified military or law-enforcement career, bringing real operational experience.",
   },
-
   {
-    num: "02",
+    icon: "license",
     title: "Fully Licensed & Insured",
-    body: "Buzzard Security operates with all required national and regional licenses, giving clients complete legal and regulatory confidence.",
+    body: "All required national and regional licenses — complete legal and regulatory confidence.",
   },
-
   {
-    num: "03",
+    icon: "clock",
     title: "24/7 Command Center",
-    body: "Our operations center monitors all deployments in real time, ensuring immediate coordination and response at any hour.",
+    body: "Our operations center monitors all deployments in real time for immediate coordination at any hour.",
   },
-
   {
-    num: "04",
+    icon: "person",
     title: "Client-First Approach",
-    body: "We tailor every security plan to the specific risks and lifestyle of each client — no template solutions, only bespoke protection.",
+    body: "Every plan is tailored to the specific risks and lifestyle of each client — bespoke, never templated.",
   },
-
   {
-    num: "05",
-    title: "Wide Coverage",
-    body: "From urban financial districts to remote private estates, Buzzard deploys across all environments with consistent professionalism.",
+    icon: "verified",
+    title: "NADRA-Verified Personnel",
+    body: "Every guard passes an extensive background check, with credentials regularly re-verified through NADRA.",
   },
-
   {
-    num: "06",
-    title: "Transparent Reporting",
-    body: "Clients receive regular incident reports and security briefings, keeping you fully informed without ever compromising operational security.",
+    icon: "bolt",
+    title: "Rapid Response",
+    body: "Trained teams and clear communication protocols for quick, coordinated response to incidents.",
   },
-
-  {
-    num: "07",
-    title: "Advanced Security Standards",
-    body: [
-      "Our security personnel are highly trained ex-armed forces and para-military professionals.",
-      "We maintain modern equipment and disciplined security procedures to ensure reliable protection."
-    ],
-  },
-
-  {
-    num: "08",
-    title: "Trusted & Verified Personnel",
-    body: [
-      "Every security guard undergoes an extensive background check before deployment.",
-      "Guard credentials are regularly verified through NADRA to maintain the highest level of trust and accountability."
-    ],
-  },
-
-  {
-    num: "09",
-    title: "Rapid Response Capability",
-    body: [
-      "Our trained security teams are prepared to respond quickly to emerging threats and security incidents.",
-      "Clear communication protocols and coordinated operations help ensure timely and effective protection."
-    ],
-  },
-
 ];
-
-

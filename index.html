@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Buzzard Security (Pvt) Ltd — Armed Guards, VIP & Residential Security in Lahore</title>
+<meta name="description" content="Licensed armed guards, VIP close protection, residential and building security across Lahore. 26 years of service. Tailored quote within 24 hours." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#050914; --bg-2:#091024; --panel:#0D1630; --panel-2:#13204A;
+    --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
+    --text:#E9ECF1; --muted:#8C96A6; --dim:#5D6878;
+    --amber:#4C8DFF; --ember:#2541E8; --gold:#8FC2FF;
+    --grad:linear-gradient(120deg,#7DD3FC 0%,#3B82F6 45%,#4338CA 100%);
+    --grad-soft:linear-gradient(135deg,rgba(76,141,255,.16),rgba(67,56,202,.06));
+    --light:#F2F5FB; --light-2:#E0E7F3; --ink:#0B0E14; --ink-muted:#5A6170;
+    --radius:20px; --radius-sm:12px;
+    --shadow:0 30px 60px -20px rgba(0,0,0,.55);
+    --head:'Space Grotesk',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif; --mono:'JetBrains Mono',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .container{width:min(1200px,92%);margin-inline:auto}
+  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);display:inline-flex;align-items:center;gap:.6rem}
+  .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--grad);box-shadow:0 0 12px var(--amber)}
+  h1,h2,h3,h4{font-family:var(--head);font-weight:600;letter-spacing:-.02em;line-height:1.08}
+  h2{font-size:clamp(2rem,4.2vw,3.25rem)}
+  .section{padding:clamp(4.5rem,9vw,7.5rem) 0;position:relative}
+  .section-head{max-width:720px;margin-bottom:3.25rem}
+  .section-head.center{margin-inline:auto;text-align:center}
+  .section-head h2{margin:.9rem 0 1rem}
+  .section-head p{color:var(--muted);font-size:1.075rem}
+  .light{background:var(--light);color:var(--ink)}
+  .light .section-head p,.light .muted{color:var(--ink-muted)}
+  .light .eyebrow{color:#2541E8}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--head);font-weight:600;font-size:.95rem;padding:.95rem 1.5rem;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+  .btn-primary{background:var(--grad);color:#FFFFFF;box-shadow:0 10px 30px -10px rgba(59,110,246,.6)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px -10px rgba(59,110,246,.75)}
+  .btn-ghost{border-color:var(--line-2);color:var(--text);background:rgba(255,255,255,.03)}
+  .btn-ghost:hover{background:rgba(255,255,255,.08)}
+  .btn svg{width:18px;height:18px}
+
+  /* Nav */
+  .nav{position:fixed;inset:16px 0 auto;z-index:50}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem .6rem .6rem 1.1rem;border-radius:999px;background:rgba(13,17,23,.72);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:.75rem}
+  .brand-mark{width:40px;height:40px;border-radius:50%;overflow:hidden;background:var(--grad);display:grid;place-items:center;flex-shrink:0}
+  .brand-mark img{width:100%;height:100%;object-fit:cover}
+  .brand-name{font-family:var(--head);font-weight:700;letter-spacing:.06em;font-size:.95rem;line-height:1.1}
+  .brand-name small{display:block;font-family:var(--mono);font-weight:500;font-size:.62rem;letter-spacing:.2em;color:var(--muted)}
+  .nav-links{display:flex;gap:.25rem;list-style:none}
+  .nav-links a{padding:.55rem 1rem;border-radius:999px;font-size:.9rem;color:var(--muted);transition:color .2s,background .2s}
+  .nav-links a:hover,.nav-links a.active{color:var(--text);background:rgba(255,255,255,.06)}
+  .nav .btn{padding:.7rem 1.2rem;font-size:.88rem}
+  .menu-btn{display:none;background:none;border:1px solid var(--line-2);color:var(--text);width:42px;height:42px;border-radius:50%;cursor:pointer}
+  .mobile-menu{display:none}
+
+  /* Pages */
+  .page{display:none}
+  .page.active{display:block;animation:fade .5s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* Hero */
+  .hero{min-height:100vh;padding:9rem 0 5rem;display:flex;align-items:center;position:relative;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg .photo{position:absolute;inset:0;background:url('images/hero.jpg') center/cover no-repeat;opacity:.22;filter:grayscale(1) contrast(1.1)}
+  .hero-bg .grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%)}
+  .hero-bg .glow{position:absolute;width:720px;height:720px;right:-160px;top:-120px;background:radial-gradient(circle,rgba(59,110,246,.28),transparent 60%);filter:blur(20px)}
+  .hero-bg .fade{position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(transparent,var(--bg))}
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:4rem;align-items:center}
+  .hero h1{font-size:clamp(2.7rem,6.4vw,5.4rem);margin:1.4rem 0 1.5rem}
+  .hero p.lead{font-size:1.15rem;color:var(--muted);max-width:540px;margin-bottom:2.2rem}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem}
+  .hero-trust{display:flex;gap:2.2rem;margin-top:3rem;padding-top:2rem;border-top:1px solid var(--line);flex-wrap:wrap}
+  .hero-trust div strong{display:block;font-family:var(--head);font-size:1.8rem;font-weight:600}
+  .hero-trust div span{font-size:.82rem;color:var(--muted)}
+
+  /* Command panel */
+  .command{background:linear-gradient(180deg,rgba(23,31,42,.85),rgba(13,17,23,.85));border:1px solid var(--line-2);border-radius:28px;padding:1.6rem;box-shadow:var(--shadow);backdrop-filter:blur(12px);position:relative}
+  .command::before{content:"";position:absolute;inset:-1px;border-radius:28px;padding:1px;background:linear-gradient(140deg,rgba(76,141,255,.6),transparent 40%,transparent 70%,rgba(67,56,202,.35));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+  .command-top{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+  .live{display:inline-flex;align-items:center;gap:.45rem;color:#7BE38F}
+  .live i{width:8px;height:8px;border-radius:50%;background:#43D464;box-shadow:0 0 0 0 rgba(67,212,100,.6);animation:pulse 2s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(67,212,100,0)}100%{box-shadow:0 0 0 0 rgba(67,212,100,0)}}
+  .radar{position:relative;aspect-ratio:1;margin:1.4rem auto;width:78%;border-radius:50%;background:radial-gradient(circle,rgba(76,141,255,.08) 0 1px,transparent 1px) center/100% 100%;border:1px solid var(--line-2)}
+  .radar::before,.radar::after{content:"";position:absolute;border-radius:50%;border:1px solid var(--line)}
+  .radar::before{inset:16%}.radar::after{inset:33%}
+  .radar .sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(76,141,255,.45),transparent 22%);animation:spin 4s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .radar .core{position:absolute;inset:42%;border-radius:50%;background:var(--grad);display:grid;place-items:center;box-shadow:0 0 40px rgba(59,110,246,.6)}
+  .radar .core svg{width:55%;height:55%;color:#FFFFFF}
+  .radar .blip{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--amber);box-shadow:0 0 12px var(--amber)}
+  .status-list{display:grid;gap:.6rem}
+  .status{display:flex;align-items:center;justify-content:space-between;padding:.8rem 1rem;border-radius:var(--radius-sm);background:rgba(255,255,255,.035);border:1px solid var(--line);font-size:.88rem}
+  .status span:last-child{font-family:var(--mono);font-size:.72rem;color:var(--amber)}
+
+  /* Marquee */
+  .clients{padding:3rem 0;border-block:1px solid var(--line);background:var(--bg-2)}
+  .clients p{text-align:center;font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;color:var(--dim);text-transform:uppercase;margin-bottom:1.6rem}
+  .marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+  .marquee-track{display:flex;gap:4.5rem;width:max-content;animation:scroll 28s linear infinite}
+  .marquee-track span{font-family:var(--head);font-weight:600;font-size:1.6rem;color:#44506A;white-space:nowrap;transition:color .2s}
+  .marquee-track span:hover{color:var(--text)}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+
+  /* Bento services */
+  .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:1.1rem}
+  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:2rem;overflow:hidden;transition:transform .3s,border-color .3s}
+  .card:hover{transform:translateY(-4px);border-color:rgba(76,141,255,.35)}
+  .card::after{content:"";position:absolute;inset:0;background:radial-gradient(500px circle at var(--mx,50%) var(--my,0%),rgba(76,141,255,.10),transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}
+  .card:hover::after{opacity:1}
+  .card .num{font-family:var(--mono);font-size:.75rem;color:var(--dim)}
+  .icon{width:52px;height:52px;border-radius:14px;background:var(--grad-soft);border:1px solid rgba(76,141,255,.25);display:grid;place-items:center;color:var(--amber);margin:1.2rem 0 1.4rem}
+  .icon svg{width:24px;height:24px}
+  .card h3{font-size:1.45rem;margin-bottom:.7rem}
+  .card p{color:var(--muted);font-size:.96rem}
+  .card .tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.4rem}
+  .card .tags span{font-size:.75rem;padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line-2);color:var(--muted)}
+  .span-4{grid-column:span 4}.span-3{grid-column:span 3}.span-2{grid-column:span 2}
+  .card.feature{background:linear-gradient(160deg,#132555 0%,var(--panel) 60%);border-color:rgba(76,141,255,.2)}
+  .card.feature h3{font-size:2rem}
+  .card .arrow{position:absolute;top:1.6rem;right:1.6rem;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;transition:background .3s,transform .3s}
+  .card:hover .arrow{background:var(--grad);color:#FFFFFF;transform:rotate(-45deg)}
+
+  /* Process */
+  .process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s;position:relative}
+  .step{background:#fff;border:1px solid var(--light-2);border-radius:var(--radius);padding:1.8rem;position:relative}
+  .step .n{font-family:var(--head);font-size:3rem;font-weight:700;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .step h3{font-size:1.25rem;margin:1rem 0 .55rem;color:var(--ink)}
+  .step p{color:var(--ink-muted);font-size:.94rem}
+  .step .bar{height:3px;border-radius:3px;background:var(--light-2);margin-top:1.4rem;overflow:hidden}
+  .step .bar i{display:block;height:100%;background:var(--grad)}
+
+  /* Why grid */
+  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .why-item{background:var(--bg);padding:2.2rem;transition:background .3s}
+  .why-item:hover{background:var(--panel)}
+  .why-item .icon{margin:0 0 1.3rem}
+  .why-item h3{font-size:1.2rem;margin-bottom:.6rem}
+  .why-item p{color:var(--muted);font-size:.93rem}
+
+  /* Industries */
+  .industries{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .ind{display:flex;gap:1.1rem;align-items:flex-start;padding:1.6rem;border-radius:var(--radius);background:#fff;border:1px solid var(--light-2);transition:transform .3s,box-shadow .3s}
+  .ind:hover{transform:translateY(-3px);box-shadow:0 20px 40px -20px rgba(11,14,20,.25)}
+  .ind .icon{margin:0;flex-shrink:0;background:#E6EEFF;border-color:#BFD3FF;color:#2550E0}
+  .ind h3{font-size:1.1rem;color:var(--ink);margin-bottom:.3rem}
+  .ind p{font-size:.9rem;color:var(--ink-muted)}
+
+  /* Stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+  .stat{padding:2rem;border-radius:var(--radius);background:var(--panel);border:1px solid var(--line);text-align:left}
+  .stat strong{display:block;font-family:var(--head);font-size:clamp(2.4rem,4vw,3.4rem);font-weight:600;line-height:1}
+  .stat h4{font-size:1rem;margin:.9rem 0 .25rem}
+  .stat p{font-size:.85rem;color:var(--muted)}
+
+  /* Testimonials */
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .quote{background:#fff;border:1px dashed #CBD3E0;border-radius:var(--radius);padding:2rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.6rem}
+  .quote .mark{font-family:var(--head);font-size:3.5rem;line-height:.6;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .quote p{color:var(--ink-muted);font-style:italic}
+  .quote .who{display:flex;align-items:center;gap:.8rem}
+  .quote .av{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--amber);display:grid;place-items:center;font-family:var(--head);font-weight:600}
+  .quote .who strong{display:block;color:var(--ink);font-size:.95rem}
+  .quote .who span{font-size:.8rem;color:var(--ink-muted)}
+  .ph-note{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;color:#2541E8;text-transform:uppercase}
+
+  /* CTA band */
+  .cta{border-radius:32px;padding:clamp(2.5rem,6vw,4.5rem);background:radial-gradient(circle at 85% 20%,rgba(59,110,246,.35),transparent 45%),linear-gradient(140deg,#0F1F4D,#0A1020 60%);border:1px solid rgba(76,141,255,.25);display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;overflow:hidden;position:relative}
+  .cta h2{font-size:clamp(2rem,4vw,3.2rem);margin:.8rem 0 1rem}
+  .cta p{color:var(--muted);max-width:480px}
+  .cta-actions{display:flex;flex-direction:column;gap:.9rem;align-items:flex-start}
+  .cta-actions .phone{font-family:var(--mono);font-size:.9rem;color:var(--muted)}
+  .cta-actions .phone a{color:var(--text)}
+
+  /* Page header (inner pages) */
+  .page-hero{padding:10rem 0 4rem;position:relative;overflow:hidden}
+  .page-hero .glow{position:absolute;width:600px;height:600px;right:-120px;top:-200px;background:radial-gradient(circle,rgba(59,110,246,.22),transparent 60%)}
+  .page-hero h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:1rem 0;max-width:900px;position:relative}
+  .page-hero p{color:var(--muted);max-width:620px;font-size:1.1rem;position:relative}
+
+  /* Services detail */
+  .svc-list{display:grid;gap:1.1rem}
+  .svc{display:grid;grid-template-columns:90px 1fr 1fr auto;gap:2rem;align-items:center;padding:2rem;border-radius:var(--radius);background:var(--panel);border:1px solid var(--line);transition:border-color .3s}
+  .svc:hover{border-color:rgba(76,141,255,.35)}
+  .svc .num{font-family:var(--head);font-size:2.6rem;font-weight:700}
+  .svc h3{font-size:1.6rem}
+  .svc p{color:var(--muted);font-size:.96rem}
+
+  /* Team */
+  .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+  .member{border-radius:var(--radius);overflow:hidden;background:var(--panel);border:1px solid var(--line);transition:transform .3s,border-color .3s}
+  .member:hover{transform:translateY(-4px);border-color:rgba(76,141,255,.35)}
+  .member .photo{aspect-ratio:4/4.3;position:relative;background:linear-gradient(160deg,#1A2440,#0B1222);display:grid;place-items:center;overflow:hidden}
+  .member .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.25);transition:filter .4s,transform .4s}
+  .member:hover .photo img{filter:none;transform:scale(1.04)}
+  .member .initials{font-family:var(--head);font-size:2.6rem;font-weight:600}
+  .member .info{padding:1.3rem 1.4rem 1.5rem}
+  .member h3{font-size:1.15rem}
+  .member span{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:start}
+  .ceo-card{position:sticky;top:110px;border-radius:28px;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
+  .ceo-card .photo{aspect-ratio:4/4.6;background:linear-gradient(160deg,#142656,#0E1218);position:relative;display:grid;place-items:center}
+  .ceo-card .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ceo-card .meta{padding:1.5rem}
+  .ceo-card .meta strong{font-family:var(--head);font-size:1.3rem;display:block}
+  .ceo-card .meta span{color:var(--muted);font-size:.9rem}
+  .pillars{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0 2rem}
+  .pillars span{padding:.5rem 1rem;border-radius:999px;background:var(--grad-soft);border:1px solid rgba(76,141,255,.25);font-family:var(--head);font-weight:500;font-size:.9rem}
+  .letter p{color:#BAC2CF;font-size:1.04rem;margin-bottom:1.25rem}
+  .letter p strong{color:var(--text)}
+  .sign{margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+  .sign strong{font-family:var(--head);font-size:1.3rem}
+  .sign span{display:block;color:var(--muted);font-size:.9rem}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+  .contact-card{display:flex;gap:1.2rem;align-items:flex-start;padding:1.8rem;border-radius:var(--radius);background:var(--panel);border:1px solid var(--line);transition:border-color .3s}
+  .contact-card:hover{border-color:rgba(76,141,255,.35)}
+  .contact-card .icon{margin:0;flex-shrink:0}
+  .contact-card h4{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem;font-weight:500}
+  .contact-card p{font-size:1.1rem;font-family:var(--head)}
+  .contact-card a.link{font-size:.85rem;color:var(--amber);display:inline-block;margin-top:.4rem}
+  .map{margin-top:1.1rem;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);height:360px;filter:grayscale(1) invert(.92) hue-rotate(180deg) contrast(.9)}
+  .map iframe{width:100%;height:100%;border:0}
+
+  /* Quote */
+  .quote-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:start}
+  .checks{list-style:none;display:grid;gap:1rem;margin:2rem 0}
+  .checks li{display:flex;gap:.9rem;align-items:flex-start;color:#BAC2CF}
+  .checks li i{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--grad);display:grid;place-items:center;color:#FFFFFF;font-style:normal;font-size:.8rem;font-weight:700}
+  .years{display:inline-flex;align-items:center;gap:1rem;padding:1rem 1.4rem;border-radius:var(--radius);background:var(--panel);border:1px solid var(--line)}
+  .years strong{font-family:var(--head);font-size:2.6rem;line-height:1}
+  .years span{font-size:.85rem;color:var(--muted);line-height:1.3}
+  form.qf{background:var(--panel);border:1px solid var(--line-2);border-radius:28px;padding:clamp(1.6rem,4vw,2.4rem);display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+  .field{display:grid;gap:.45rem}
+  .field.full{grid-column:1/-1}
+  .field label{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .field input,.field select,.field textarea{width:100%;font:inherit;color:var(--text);background:var(--bg-2);border:1px solid var(--line-2);border-radius:var(--radius-sm);padding:.9rem 1rem;outline:none;transition:border-color .2s,box-shadow .2s}
+  .field textarea{min-height:130px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--amber);box-shadow:0 0 0 4px rgba(76,141,255,.12)}
+  .field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%238C96A6' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}
+  .form-foot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:.4rem}
+  .form-foot small{color:var(--dim)}
+  .form-ok{grid-column:1/-1;display:none;padding:1rem;border-radius:var(--radius-sm);background:rgba(67,212,100,.08);border:1px solid rgba(67,212,100,.3);color:#9BE8AA;font-size:.9rem}
+
+  /* Footer */
+  footer{background:#05070A;border-top:1px solid var(--line);padding:4.5rem 0 2rem}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2.5rem}
+  .foot-grid p{color:var(--muted);font-size:.92rem;margin-top:1.2rem;max-width:340px}
+  .foot-grid h5{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:1.1rem;font-weight:500}
+  .foot-grid ul{list-style:none;display:grid;gap:.6rem}
+  .foot-grid ul a{color:#AEB6C3;font-size:.92rem;transition:color .2s}
+  .foot-grid ul a:hover{color:var(--amber)}
+  .foot-bottom{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:var(--dim);font-size:.82rem}
+
+  .wa-float{position:fixed;right:22px;bottom:22px;z-index:40;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transition:transform .2s}
+  .wa-float:hover{transform:scale(1.08)}
+  .wa-float svg{width:28px;height:28px;color:#fff}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid,.about-grid,.quote-grid,.cta{grid-template-columns:1fr}
+    .command{max-width:480px}
+    .process,.stats,.team-grid{grid-template-columns:repeat(2,1fr)}
+    .why,.industries,.quotes{grid-template-columns:repeat(2,1fr)}
+    .bento .span-4,.bento .span-3,.bento .span-2{grid-column:span 6}
+    .svc{grid-template-columns:70px 1fr;}
+    .svc p,.svc .btn{grid-column:2}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .ceo-card{position:static}
+  }
+  @media (max-width:860px){
+    .nav-links,.nav .btn{display:none}
+    .menu-btn{display:grid;place-items:center}
+    .mobile-menu.open{display:grid;gap:.3rem;margin-top:.6rem;padding:1rem;border-radius:24px;background:rgba(13,17,23,.96);border:1px solid var(--line)}
+    .mobile-menu a{padding:.85rem 1rem;border-radius:12px;color:var(--muted)}
+    .mobile-menu a.active{color:var(--text);background:rgba(255,255,255,.06)}
+  }
+  @media (max-width:640px){
+    .process,.stats,.team-grid,.why,.industries,.quotes,.contact-grid,.foot-grid{grid-template-columns:1fr}
+    form.qf{grid-template-columns:1fr}
+    .hero-trust{gap:1.5rem}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="Buzzard Security home">
+        <span class="brand-mark">
+          <!-- Replace with your eagle logo: images/logo.png -->
+          <img src="images/logo.png" alt="Buzzard Security logo" onerror="this.replaceWith(Object.assign(document.createElement('span'),{innerHTML:document.getElementById('shield-svg').innerHTML,style:'width:22px;height:22px;color:#FFFFFF;display:grid'}))">
+        </span>
+        <span class="brand-name">BUZZARD SECURITY<small>(PVT) LTD · LAHORE</small></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home" data-link>Home</a></li>
+        <li><a href="#services" data-link>Services</a></li>
+        <li><a href="#team" data-link>Team</a></li>
+        <li><a href="#about" data-link>About Us</a></li>
+        <li><a href="#contact" data-link>Contact</a></li>
+      </ul>
+      <a href="#quote" class="btn btn-primary">Get a Quotation</a>
+      <button class="menu-btn" aria-label="Open menu" id="menuBtn">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 5h14M2 9h14M2 13h14"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="#home" data-link>Home</a><a href="#services" data-link>Services</a><a href="#team" data-link>Team</a>
+      <a href="#about" data-link>About Us</a><a href="#contact" data-link>Contact</a>
+      <a href="#quote" class="btn btn-primary" style="justify-content:center;margin-top:.4rem">Get a Quotation</a>
+    </nav>
+  </div>
+</header>
+
+<template id="shield-svg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></template>
+
+<main>
+<!-- ================= HOME ================= -->
+<section class="page" id="page-home">
+  <div class="hero">
+    <div class="hero-bg"><div class="photo"></div><div class="grid"></div><div class="glow"></div><div class="fade"></div></div>
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Trusted &amp; fully licensed · Since 26 years</span>
+        <h1>Protection built on principles, <span class="grad-text">not protocols.</span></h1>
+        <p class="lead">Licensed armed guards, VIP close protection and site security for banks, residences and commercial properties across Lahore — monitored 24/7 by our command center.</p>
+        <div class="hero-ctas">
+          <a href="#quote" class="btn btn-primary">Get your free quote
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="https://wa.me/923334054012" target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp us</a>
+        </div>
+        <div class="hero-trust">
+          <div><strong class="grad-text">26 yrs</strong><span>In operation</span></div>
+          <div><strong>24/7</strong><span>Command center</span></div>
+          <div><strong>&lt;1 hr</strong><span>First response</span></div>
+        </div>
+      </div>
+
+      <div class="command reveal">
+        <div class="command-top"><span>Command Center</span><span class="live"><i></i>Online</span></div>
+        <div class="radar">
+          <div class="sweep"></div>
+          <span class="blip" style="top:22%;left:64%"></span>
+          <span class="blip" style="top:62%;left:24%"></span>
+          <span class="blip" style="top:72%;left:70%"></span>
+          <div class="core"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        </div>
+        <div class="status-list">
+          <div class="status"><span>Personnel verified via NADRA</span><span>VERIFIED</span></div>
+          <div class="status"><span>National &amp; regional licenses</span><span>ACTIVE</span></div>
+          <div class="status"><span>Live deployment monitoring</span><span>24 / 7</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="clients">
+    <div class="container">
+      <p>Trusted by leading institutions</p>
+      <div class="marquee"><div class="marquee-track">
+        <!-- Swap these wordmarks for your client logos (use white/mono versions on dark) -->
+        <span>NBP</span><span>TrangoTek (Pvt) Ltd</span><span>Changhong Ruba</span><span>Rijas Developments</span><span>NBP</span><span>TrangoTek (Pvt) Ltd</span><span>Changhong Ruba</span><span>Rijas Developments</span>
+        <span>NBP</span><span>TrangoTek (Pvt) Ltd</span><span>Changhong Ruba</span><span>Rijas Developments</span><span>NBP</span><span>TrangoTek (Pvt) Ltd</span><span>Changhong Ruba</span><span>Rijas Developments</span>
+      </div></div>
+    </div>
+  </div>
+
+  <!-- Services bento -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">What we do</span>
+        <h2>Specialized in what <span class="grad-text">matters most.</span></h2>
+        <p>Four core services, each planned around your site, your people and your risk — never a one-size package.</p>
+      </div>
+      <div class="bento">
+        <a href="#services" class="card feature span-4 reveal">
+          <span class="num">01</span><span class="arrow">→</span>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Armed Guard Services</h3>
+          <p>Licensed, trained armed personnel providing on-site security for banks, corporate headquarters and high-value facilities — 24 hours a day, 7 days a week.</p>
+          <div class="tags"><span>Banks</span><span>Corporate HQs</span><span>Cash-in-transit</span><span>24/7 shifts</span></div>
+        </a>
+        <a href="#services" class="card span-2 reveal">
+          <span class="num">02</span><span class="arrow">→</span>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0113 0"/></svg></div>
+          <h3>VIP Protection</h3>
+          <p>Discreet close protection for executives, dignitaries and high-net-worth individuals.</p>
+        </a>
+        <a href="#services" class="card span-3 reveal">
+          <span class="num">03</span><span class="arrow">→</span>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></div>
+          <h3>Residential Security</h3>
+          <p>Access control, patrols, monitoring and emergency response for private homes and estates.</p>
+        </a>
+        <a href="#services" class="card span-3 reveal">
+          <span class="num">04</span><span class="arrow">→</span>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg></div>
+          <h3>Building &amp; Facility Security</h3>
+          <p>Layered access control and rapid incident response for towers, plazas and institutions.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section light">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">How we work</span>
+        <h2>From first call to full protection.</h2>
+      </div>
+      <div class="process">
+        <div class="step reveal"><span class="n">01</span><h3>Consultation</h3><p>We listen first — understanding your risks, routines and what matters most to you.</p><div class="bar"><i style="width:25%"></i></div></div>
+        <div class="step reveal"><span class="n">02</span><h3>Risk Assessment</h3><p>A senior officer surveys the site or profile and maps every vulnerability in detail.</p><div class="bar"><i style="width:50%"></i></div></div>
+        <div class="step reveal"><span class="n">03</span><h3>Tailored Plan</h3><p>You receive a clear, itemised protection plan and quotation — no packages, no jargon.</p><div class="bar"><i style="width:75%"></i></div></div>
+        <div class="step reveal"><span class="n">04</span><h3>Deployment</h3><p>Vetted agents are placed and monitored 24/7 by our command center from day one.</p><div class="bar"><i style="width:100%"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why Buzzard</span>
+        <h2>Discipline you can <span class="grad-text">rely on.</span></h2>
+      </div>
+      <div class="why reveal">
+        <div class="why-item"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15l-3.5 2 1-4-3-2.7 4-.3L12 6l1.5 4 4 .3-3 2.7 1 4z"/></svg></div><h3>Elite Backgrounds</h3><p>Every agent comes from a verified military or law-enforcement career, bringing real operational experience.</p></div>
+        <div class="why-item"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg></div><h3>Fully Licensed &amp; Insured</h3><p>All required national and regional licenses — complete legal and regulatory confidence.</p></div>
+        <div class="why-item"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>24/7 Command Center</h3><p>Our operations center monitors all deployments in real time for immediate coordination at any hour.</p></div>
+        <div class="why-item"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><h3>Client-First Approach</h3><p>Every plan is tailored to the specific risks and lifestyle of each client — bespoke, never templated.</p></div>
+        <div class="why-item"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div><h3>NADRA-Verified Personnel</h3><p>Every guard passes an extensive background check, with credentials regularly re-verified through NADRA.</p></div>
+        <div class="why-item"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div><h3>Rapid Response</h3><p>Trained teams and clear communication protocols for quick, coordinated response to incidents.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section class="section light">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Industries we serve</span>
+        <h2>Protection for every sector.</h2>
+      </div>
+      <div class="industries">
+        <div class="ind reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-7 10 7z"/></svg></div><div><h3>Banks &amp; Finance</h3><p>Branch, vault and cash-in-transit security.</p></div></div>
+        <div class="ind reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg></div><div><h3>Private Residences</h3><p>Estate patrols, access control and monitoring.</p></div></div>
+        <div class="ind reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg></div><div><h3>Corporate &amp; Offices</h3><p>Reception, lobby and facility protection.</p></div></div>
+        <div class="ind reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg></div><div><h3>Retail &amp; Malls</h3><p>Loss prevention and crowd management.</p></div></div>
+        <div class="ind reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/><circle cx="9" cy="7" r="4"/></svg></div><div><h3>Events &amp; Functions</h3><p>Discreet crowd and VIP entrance control.</p></div></div>
+        <div class="ind reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M4 20V8l8-5 8 5v12M9 20v-6h6v6"/></svg></div><div><h3>Construction &amp; Sites</h3><p>Asset protection and after-hours patrols.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">By the numbers</span>
+        <h2>Built on consistency, <span class="grad-text">discretion and results.</span></h2>
+      </div>
+      <div class="stats">
+        <div class="stat reveal"><strong class="grad-text" data-count="26">0</strong><h4>Years of service</h4><p>Protecting Lahore since day one</p></div>
+        <div class="stat reveal"><strong>24/7</strong><h4>Live monitoring</h4><p>Every deployment, every hour</p></div>
+        <div class="stat reveal"><strong>1 hr</strong><h4>Response time</h4><p>Average time to first reply</p></div>
+        <div class="stat reveal"><strong>24 hr</strong><h4>Quote turnaround</h4><p>Tailored plan, no obligation</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section light">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Client voices</span>
+        <h2>Those we protect, speak.</h2>
+      </div>
+      <!-- PLACEHOLDERS: replace with real quotes, names and titles approved by the client -->
+      <div class="quotes">
+        <div class="quote reveal"><span class="mark">“</span><p>Add a real quote from a banking or corporate client here, with their permission.</p><div class="who"><span class="av">—</span><div><strong>Client name</strong><span>Title — Organisation</span><div class="ph-note">Placeholder</div></div></div></div>
+        <div class="quote reveal"><span class="mark">“</span><p>Add a real quote from a VIP protection client here, with their permission.</p><div class="who"><span class="av">—</span><div><strong>Client name</strong><span>Title — Organisation</span><div class="ph-note">Placeholder</div></div></div></div>
+        <div class="quote reveal"><span class="mark">“</span><p>Add a real quote from a residential client here, with their permission.</p><div class="who"><span class="av">—</span><div><strong>Client name</strong><span>Private client — Area</span><div class="ph-note">Placeholder</div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta reveal">
+        <div>
+          <span class="eyebrow">Protect what matters</span>
+          <h2>Get a tailored security plan in <span class="grad-text">24 hours.</span></h2>
+          <p>Tell us what you need to protect. We'll assess the risk and send a discreet, no-obligation proposal — no pressure, no jargon.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#quote" class="btn btn-primary">Get your free quote →</a>
+          <span class="phone">or call <a href="tel:+923334054012">+92 333 4054012</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="page" id="page-services">
+  <div class="page-hero"><div class="glow"></div>
+    <div class="container">
+      <span class="eyebrow">What we do</span>
+      <h1>Specialized in what <span class="grad-text">matters most.</span></h1>
+      <p>Every service is planned around a senior officer's on-site risk assessment and monitored live by our command center.</p>
+    </div>
+  </div>
+  <section class="section" style="padding-top:1rem">
+    <div class="container svc-list">
+      <div class="svc reveal"><span class="num grad-text">01</span><h3>Armed Guard Services</h3><p>Licensed and trained armed personnel providing on-site security for banks, corporate headquarters and high-value facilities — 24 hours a day, 7 days a week.</p><a href="#quote" class="btn btn-ghost">Enquire</a></div>
+      <div class="svc reveal"><span class="num grad-text">02</span><h3>VIP Personal Protection</h3><p>Discreet close protection for executives, dignitaries and high-net-worth individuals. Our agents blend in while holding an unwavering security perimeter.</p><a href="#quote" class="btn btn-ghost">Enquire</a></div>
+      <div class="svc reveal"><span class="num grad-text">03</span><h3>Residential Security</h3><p>Comprehensive security for private homes and estates — from access control and patrol services to integrated monitoring and emergency response.</p><a href="#quote" class="btn btn-ghost">Enquire</a></div>
+      <div class="svc reveal"><span class="num grad-text">04</span><h3>Building &amp; Facility Security</h3><p>Customised plans for commercial towers, mixed-use developments and institutional buildings that need layered access control and rapid incident response.</p><a href="#quote" class="btn btn-ghost">Enquire</a></div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section class="page" id="page-team">
+  <div class="page-hero"><div class="glow"></div>
+    <div class="container">
+      <span class="eyebrow">Our leadership</span>
+      <h1>The people behind <span class="grad-text">your protection.</span></h1>
+      <p>Led by a retired Army officer, our team combines military discipline with modern security operations.</p>
+    </div>
+  </div>
+  <section class="section" style="padding-top:1rem">
+    <div class="container team-grid" id="teamGrid"></div>
+  </section>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="page" id="page-about">
+  <div class="page-hero"><div class="glow"></div>
+    <div class="container">
+      <span class="eyebrow">About us</span>
+      <h1>Protecting people. Securing assets. <span class="grad-text">Building trust.</span></h1>
+    </div>
+  </div>
+  <section class="section" style="padding-top:1rem">
+    <div class="container about-grid">
+      <aside class="ceo-card reveal">
+        <div class="photo">
+          <img src="images/team/shaukat-ali.jpg" alt="Major Shaukat Ali (R)" onerror="this.remove()">
+          <span class="grad-text" style="font-family:var(--head);font-size:4rem;font-weight:700">SA</span>
+        </div>
+        <div class="meta"><strong>Major Shaukat Ali (R)</strong><span>Chief Executive Officer</span></div>
+      </aside>
+      <article class="letter reveal">
+        <span class="eyebrow">Message from the CEO</span>
+        <div class="pillars"><span>Professional people</span><span>Disciplined operations</span><span>Constant vigilance</span><span>Clear understanding of risk</span></div>
+        <p>Welcome to Buzzard Security (Pvt.) Limited. At Buzzard Security, we understand that effective security is built on professional people, disciplined operations, constant vigilance, and a clear understanding of risk. Our responsibility goes beyond simply providing guards — we provide <strong>security solutions</strong> designed to protect people, property, events, and organizational interests.</p>
+        <p>We provide armed and unarmed security personnel, event security, and executive protection services, tailored to the specific requirements of our clients. Every assignment begins with understanding the environment, identifying potential risks, defining responsibilities, and deploying the appropriate level of security. Our armed and unarmed guards are deployed for residential, commercial, corporate, industrial, and other security requirements. Our operational focus includes access control, perimeter security, visitor management, surveillance, incident reporting, and maintaining a visible and professional security presence.</p>
+        <p>For events and special functions, our teams focus on access management, crowd control, perimeter protection, emergency coordination, and maintaining a safe and orderly environment for guests and organizers. Our executive protection services are designed for individuals who require a higher level of personal security. Protection is based on advance planning, risk assessment, professional conduct, situational awareness, secure movement, and close coordination with the client and relevant stakeholders.</p>
+        <p>At Buzzard Security, we believe that every client has <strong>unique security requirements</strong>. Our approach is therefore based on risk assessment, trained personnel, effective supervision, clearly defined SOPs, and continuous monitoring. We maintain accountability throughout our operations and continuously seek to improve the quality and reliability of our services.</p>
+        <p>Security is ultimately about trust. When a client entrusts us with the safety of their people, property, or reputation, we take that responsibility seriously. Buzzard Security (Pvt.) Limited is committed to providing professional, dependable, and responsive security services — every day, at every assignment.</p>
+        <div class="sign"><strong>Major Shaukat Ali (R)</strong><span>Chief Executive Officer, Buzzard Security (Pvt.) Limited</span></div>
+      </article>
+    </div>
+  </section>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="page" id="page-contact">
+  <div class="page-hero"><div class="glow"></div>
+    <div class="container">
+      <span class="eyebrow">Get in touch</span>
+      <h1>Start with a <span class="grad-text">conversation.</span></h1>
+      <p>Whether you need a quote, a consultation, or have questions about how we can protect what matters most — we respond within 1 hour.</p>
+    </div>
+  </div>
+  <section class="section" style="padding-top:1rem">
+    <div class="container">
+      <div class="contact-grid">
+        <a href="https://wa.me/923334054012" target="_blank" rel="noopener" class="contact-card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></div><div><h4>Call or WhatsApp</h4><p>+92 333 4054012</p></div></a>
+        <a href="mailto:buzzardlahore@gmail.com" class="contact-card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div><div><h4>Email</h4><p>buzzardlahore@gmail.com</p></div></a>
+        <div class="contact-card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h4>Head Office</h4><p>99-A Judicial Phase-II, Raiwind Road, Lahore</p></div></div>
+        <div class="contact-card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg></div><div><h4>Sub Office</h4><p>40-A Ali Town, Raiwind Road, Lahore</p><a class="link" href="https://maps.google.com/?q=Ali+Town+Raiwind+Road+Lahore" target="_blank" rel="noopener">View on Google Maps →</a></div></div>
+      </div>
+      <div class="map reveal">
+        <iframe loading="lazy" title="Office location" src="https://maps.google.com/maps?q=Ali%20Town%20Raiwind%20Road%20Lahore&z=14&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= QUOTE ================= -->
+<section class="page" id="page-quote">
+  <div class="page-hero"><div class="glow"></div>
+    <div class="container">
+      <span class="eyebrow">Request a quotation</span>
+      <h1>A tailored quote, <span class="grad-text">within 24 hours.</span></h1>
+    </div>
+  </div>
+  <section class="section" style="padding-top:1rem">
+    <div class="container quote-grid">
+      <div class="reveal">
+        <p class="muted" style="color:var(--muted);font-size:1.08rem">Every engagement is priced to your exact risk profile — no packages, no guesswork. Tell us what you need protected and our team returns a clear, itemised quotation with no obligation.</p>
+        <ul class="checks">
+          <li><i>✓</i>Itemised pricing built around your specific risk — never a fixed package.</li>
+          <li><i>✓</i>Reviewed by a senior protection officer, not an automated estimate.</li>
+          <li><i>✓</i>Completely free and confidential, with zero obligation to proceed.</li>
+        </ul>
+        <div class="years"><strong class="grad-text">26</strong><span>Years protecting<br>Lahore</span></div>
+      </div>
+      <form class="qf reveal" id="quoteForm">
+        <div class="field"><label for="fn">First name</label><input id="fn" name="first" required placeholder="Ali"></div>
+        <div class="field"><label for="ln">Last name</label><input id="ln" name="last" required placeholder="Khan"></div>
+        <div class="field full"><label for="em">Email address</label><input id="em" name="email" type="email" placeholder="you@company.com"></div>
+        <div class="field full"><label for="ph">Phone number</label><input id="ph" name="phone" type="tel" required placeholder="+92 3xx xxxxxxx"></div>
+        <div class="field full"><label for="sv">Service needed</label>
+          <select id="sv" name="service"><option>Armed Guard Services</option><option>VIP Personal Protection</option><option>Residential Security</option><option>Building &amp; Facility Security</option><option>Event Security</option><option>Other</option></select></div>
+        <div class="field full"><label for="msg">Message</label><textarea id="msg" name="message" placeholder="Describe your site, number of guards, shift timings…"></textarea></div>
+        <div class="form-ok" id="formOk">Opening WhatsApp with your enquiry — we'll reply within 1 hour.</div>
+        <div class="form-foot"><small>Free, no-obligation consultation · We reply within 1 hour.</small><button class="btn btn-primary" type="submit">Send enquiry →</button></div>
+      </form>
+    </div>
+  </section>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a href="#home" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#FFFFFF" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><span class="brand-name">BUZZARD SECURITY<small>(PVT) LTD</small></span></a>
+        <p>Elite protection for those who demand reliability above all else. Serving banks, residences, commercial properties and VIP clients.</p>
+      </div>
+      <div><h5>Services</h5><ul><li><a href="#services">Armed Guards</a></li><li><a href="#services">VIP Protection</a></li><li><a href="#services">Residential</a></li><li><a href="#services">Buildings</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="#about">About Us</a></li><li><a href="#team">Our Team</a></li><li><a href="#contact">Contact</a></li><li><a href="#quote">Get a Quote</a></li></ul></div>
+      <div><h5>Reach us</h5><ul><li><a href="tel:+923334054012">+92 333 4054012</a></li><li><a href="mailto:buzzardlahore@gmail.com">buzzardlahore@gmail.com</a></li><li><a href="#contact">99-A Judicial Phase-II, Raiwind Road, Lahore</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© <span id="yr"></span> Buzzard Security (Pvt) Ltd. All rights reserved.</span><span>Licensed &amp; insured · Lahore, Pakistan</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923334054012" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>
+</a>
+
+<script>
+  // ---------- Team data (add photos at images/team/<file>) ----------
+  const team = [
+    {n:'Major Shaukat Ali (R)', r:'Chief Executive Officer', img:'shaukat-ali.jpg'},
+    {n:'Awais Shaukat', r:'Executive Director', img:'awais-shaukat.jpg'},
+    {n:'Azhar Hassan', r:'Finance Manager', img:'azhar-hassan.jpg'},
+    {n:'Shahid Abbas', r:'Operations Manager', img:'shahid-abbas.jpg'},
+    {n:'Salman Javed', r:'Account Officer', img:'salman-javed.jpg'},
+    {n:'Muhammad Ashraf', r:'Marketing Executive', img:'muhammad-ashraf.jpg'},
+    {n:'Muhammad Tariq', r:'Recovery Officer', img:'muhammad-tariq.jpg'},
+    {n:'Touseeq Haider', r:'Professional Chef', img:'touseeq-haider.jpg'},
+  ];
+  const initials = s => s.replace(/\(.*?\)|Major/g,'').trim().split(/\s+/).map(w=>w[0]).slice(0,2).join('');
+  document.getElementById('teamGrid').innerHTML = team.map(m => `
+    <div class="member reveal">
+      <div class="photo">
+        <span class="initials grad-text">${initials(m.n)}</span>
+        <img src="images/team/${m.img}" alt="${m.n}" onerror="this.remove()">
+      </div>
+      <div class="info"><h3>${m.n}</h3><span>${m.r}</span></div>
+    </div>`).join('');
+
+  // ---------- Router ----------
+  const pages = ['home','services','team','about','contact','quote'];
+  function route(){
+    const id = (location.hash.slice(1) || 'home');
+    const page = pages.includes(id) ? id : 'home';
+    document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-'+page));
+    document.querySelectorAll('[data-link]').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#'+page));
+    document.getElementById('mobileMenu').classList.remove('open');
+    window.scrollTo({top:0, behavior:'instant'});
+    observeReveals();
+  }
+  window.addEventListener('hashchange', route);
+
+  // ---------- Reveal on scroll ----------
+  let io;
+  function observeReveals(){
+    io && io.disconnect();
+    io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }), {threshold:.12});
+    document.querySelectorAll('.page.active .reveal:not(.in)').forEach(el => io.observe(el));
+    document.querySelectorAll('.page.active [data-count]').forEach(countUp);
+  }
+  function countUp(el){
+    if(el.dataset.done) return; el.dataset.done = 1;
+    const end = +el.dataset.count; let n = 0;
+    const t = setInterval(() => { n++; el.textContent = n; if(n >= end) clearInterval(t); }, 45);
+  }
+
+  // ---------- Card spotlight ----------
+  document.addEventListener('pointermove', e => {
+    const c = e.target.closest('.card'); if(!c) return;
+    const r = c.getBoundingClientRect();
+    c.style.setProperty('--mx', (e.clientX - r.left)+'px'); c.style.setProperty('--my', (e.clientY - r.top)+'px');
+  });
+
+  // ---------- Mobile menu ----------
+  document.getElementById('menuBtn').onclick = () => document.getElementById('mobileMenu').classList.toggle('open');
+
+  // ---------- Quote form → WhatsApp ----------
+  document.getElementById('quoteForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = Object.fromEntries(new FormData(e.target));
+    const text = `New quote enquiry%0A%0AName: ${f.first} ${f.last}%0APhone: ${f.phone}%0AEmail: ${f.email||'-'}%0AService: ${f.service}%0AMessage: ${f.message||'-'}`;
+    document.getElementById('formOk').style.display = 'block';
+    window.open(`https://wa.me/923334054012?text=${text}`, '_blank');
+    e.target.reset();
+  });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  route();
+</script>
+</body>
+</html>

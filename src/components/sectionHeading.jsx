@@ -1,23 +1,14 @@
 import Reveal from "@/components/reveal";
+import Eyebrow from "@/components/eyebrow";
 
-export default function SectionHeading({ eyebrow, title, align = "left" }) {
-  const isCenter = align === "center";
-
+export default function SectionHeading({ eyebrow, title, accent, body, center = false, light = false, as: Heading = "h2" }) {
   return (
-    <Reveal variant="rise" className={isCenter ? "text-center" : "text-left"}>
-      {eyebrow && (
-        <span
-          className={`mb-4 flex items-center gap-2 text-sm font-medium tracking-[0.2em] text-accent uppercase ${
-            isCenter ? "justify-center" : ""
-          }`}
-        >
-          <span className="h-px w-6 bg-accent-deep" />
-          {eyebrow}
-        </span>
-      )}
-      <h2 className="max-w-2xl text-4xl leading-tight text-text md:text-5xl">
-        {title}
-      </h2>
+    <Reveal className={`mb-13 max-w-180 ${center ? "mx-auto text-center" : ""}`}>
+      <Eyebrow light={light}>{eyebrow}</Eyebrow>
+      <Heading className="mb-4 mt-3.5 text-[clamp(2rem,4.2vw,3.25rem)]">
+        {title} {accent && <span className="text-grad">{accent}</span>}
+      </Heading>
+      {body && <p className={`text-[17px] ${light ? "text-ink-muted" : "text-muted"}`}>{body}</p>}
     </Reveal>
   );
 }

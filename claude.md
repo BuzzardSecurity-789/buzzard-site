@@ -2,7 +2,7 @@
 
 * Use **Tailwind CSS** for all styling.
 * Do **not** use the `style` attribute or inline styles anywhere in the project.
-* Each section should have an `index.ts` file that exports all components to simplify imports.
+* Each section should have an `index.js` file that exports all components to simplify imports.
 * Keep the implementation as simple as possible. Avoid overengineering.
 * Minimize the use of unnecessary `const` declarations.
 * Define all color variables in `global.css` and use those variables consistently throughout the project.
