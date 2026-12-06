@@ -1,6 +1,6 @@
 import { services } from "./services";
 
-export const siteUrl = "https://buzzardsecurity.com";
+export const siteUrl = "https://www.buzzardsecurity.com";
 export const siteName = "Buzzard Security (Pvt) Ltd";
 
 export const pageSeo = {

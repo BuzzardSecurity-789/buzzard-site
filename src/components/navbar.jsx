@@ -31,9 +31,9 @@ export default function Navbar() {
               priority
               className="size-10 shrink-0 rounded-full bg-grad object-cover"
             />
-            <span className="font-head text-[15px] font-bold uppercase leading-tight tracking-[0.06em]">
+            <span className="font-head text-base font-bold uppercase leading-tight tracking-[0.06em]">
               {navBrand.name}
-              <small className="block font-mono text-[10px] font-medium tracking-[0.2em] text-muted">
+              <small className="block font-mono text-[11px] font-medium tracking-[0.2em] text-muted">
                 {navBrand.suffix}
               </small>
             </span>

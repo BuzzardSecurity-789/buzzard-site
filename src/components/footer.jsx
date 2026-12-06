@@ -17,25 +17,25 @@ export default function Footer() {
                 height={40}
                 className="size-10 rounded-full bg-grad object-cover"
               />
-              <span className="font-head text-[15px] font-bold uppercase leading-tight tracking-[0.06em]">
+              <span className="font-head text-base font-bold uppercase leading-tight tracking-[0.06em]">
                 {footerBrand.name}
-                <small className="block font-mono text-[10px] font-medium tracking-[0.2em] text-muted">
+                <small className="block font-mono text-[11px] font-medium tracking-[0.2em] text-muted">
                   {footerBrand.suffix}
                 </small>
               </span>
             </Link>
-            <p className="mt-5 max-w-85 text-[15px] text-muted">{footerBrand.tagline}</p>
+            <p className="mt-5 max-w-85 text-base text-muted">{footerBrand.tagline}</p>
           </div>
 
           {footerColumns.map((col) => (
             <div key={col.heading}>
-              <h5 className="mb-4.5 font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-dim">
+              <h5 className="mb-4.5 font-mono text-sm font-semibold uppercase tracking-[0.12em] text-soft">
                 {col.heading}
               </h5>
               <ul className="grid gap-2.5">
                 {col.links.map((link) => (
                   <li key={link.label}>
-                    <Link href={link.href} className="text-[15px] text-soft transition-colors hover:text-accent">
+                    <Link href={link.href} className="text-base text-soft transition-colors hover:text-accent">
                       {link.label}
                     </Link>
                   </li>
@@ -45,7 +45,7 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-14 flex flex-wrap justify-between gap-4 border-t border-line pt-6 text-[13px] text-dim">
+        <div className="mt-14 flex flex-wrap justify-between gap-4 border-t border-line pt-6 text-sm text-dim">
           <span>
             © {new Date().getFullYear()} {footerCopyright}
           </span>

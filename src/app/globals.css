@@ -11,10 +11,10 @@
   --color-line: rgb(255 255 255 / 0.08);
   --color-line-2: rgb(255 255 255 / 0.14);
   --color-text: #e9ecf1;
-  --color-soft: #bac2cf;
-  --color-muted: #8c96a6;
-  --color-dim: #5d6878;
-  --color-faint: #44506a;
+  --color-soft: #d3d9e3;
+  --color-muted: #b0b9c7;
+  --color-dim: #8f9aac;
+  --color-faint: #66728a;
   --color-accent: #4c8dff;
   --color-ember: #2541e8;
   --color-gold: #8fc2ff;
@@ -24,13 +24,19 @@
   --color-light: #f2f5fb;
   --color-light-2: #e0e7f3;
   --color-ink: #0b0e14;
-  --color-ink-muted: #5a6170;
+  --color-ink-muted: #434a58;
   --color-chip: #e6eeff;
   --color-chip-line: #bfd3ff;
   --color-success: #43d464;
   --color-success-soft: #9be8aa;
   --color-error: #ff6b6b;
   --color-whatsapp: #25d366;
+  --color-google-red: #ea4335;
+  --color-google-red-dark: #c5221f;
+  --color-google-blue: #4285f4;
+  --color-google-blue-dark: #1a73e8;
+  --color-google-green: #34a853;
+  --color-google-yellow: #fbbc04;
 
   /* Type */
   --font-head: var(--font-space-grotesk), system-ui, sans-serif;
@@ -90,7 +96,7 @@
 
 @layer base {
   body {
-    @apply bg-bg font-sans leading-relaxed text-text antialiased;
+    @apply bg-bg font-sans text-[17px] leading-relaxed text-text antialiased;
   }
   h1, h2, h3, h4 {
     @apply font-head font-semibold leading-[1.08] tracking-tight;

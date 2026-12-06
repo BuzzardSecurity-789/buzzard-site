@@ -17,7 +17,7 @@ export default function Industries() {
                 <Icon name={ind.icon} />
               </div>
               <div>
-                <h3 className="mb-1 text-lg">{ind.title}</h3>
+                <h3 className="mb-1 text-xl">{ind.title}</h3>
                 <p className="text-sm text-ink-muted">{ind.body}</p>
               </div>
             </Reveal>

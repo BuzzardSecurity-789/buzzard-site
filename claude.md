@@ -15,3 +15,7 @@
   * **Components:** `.jsx`
 * Structure the project by creating reusable components and organizing them into their respective section folders.
 * Build the project using a modular, component-based architecture with clear separation of concerns.
+* use Next js Link tag for links
+* use Next js Image tag for images
+* never commit anything by yourself into any branch and dont make changes into the main branch 
+

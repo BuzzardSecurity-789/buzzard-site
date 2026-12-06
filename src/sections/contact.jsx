@@ -9,10 +9,17 @@ function ContactCard({ icon, label, value, mapUrl, mapLabel }) {
         <Icon name={icon} />
       </div>
       <div>
-        <h2 className="mb-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-muted">{label}</h2>
+        <h2 className="mb-1.5 font-mono text-sm font-semibold uppercase tracking-[0.12em] text-muted">
+          {label}
+        </h2>
         <p className="font-head text-lg">{value}</p>
         {mapUrl && (
-          <Link href={mapUrl} target="_blank" rel="noopener noreferrer" className="mt-1.5 inline-block text-sm text-accent">
+          <Link
+            href={mapUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-1.5 inline-block text-sm text-accent"
+          >
             {mapLabel}
           </Link>
         )}
@@ -37,7 +44,10 @@ export default function Contact() {
                   <Link
                     href={c.href}
                     className={cardClass}
-                    {...(c.external && { target: "_blank", rel: "noopener noreferrer" })}
+                    {...(c.external && {
+                      target: "_blank",
+                      rel: "noopener noreferrer",
+                    })}
                   >
                     <ContactCard {...c} />
                   </Link>
@@ -49,8 +59,13 @@ export default function Contact() {
               </Reveal>
             ))}
           </div>
-          <Reveal className="mt-4.5 h-90 overflow-hidden rounded-[20px] border border-line contrast-90 grayscale hue-rotate-180 invert-[.92]">
-            <iframe loading="lazy" title={contactContent.mapTitle} src={contactContent.mapEmbed} className="size-full border-0" />
+          <Reveal className="mt-4.5 h-90 overflow-hidden rounded-[20px] border border-line">
+            <iframe
+              loading="lazy"
+              title={contactContent.mapTitle}
+              src={contactContent.mapEmbed}
+              className="size-full border-0"
+            />
           </Reveal>
         </div>
       </section>

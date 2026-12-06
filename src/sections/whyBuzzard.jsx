@@ -12,8 +12,8 @@ export default function WhyBuzzard() {
               <div className="mb-5 grid size-13 place-items-center rounded-[14px] border border-accent/25 bg-grad-soft text-accent">
                 <Icon name={w.icon} />
               </div>
-              <h3 className="mb-2.5 text-xl">{w.title}</h3>
-              <p className="text-[15px] text-muted">{w.body}</p>
+              <h3 className="mb-2.5 text-2xl">{w.title}</h3>
+              <p className="text-base text-muted">{w.body}</p>
             </div>
           ))}
         </Reveal>
