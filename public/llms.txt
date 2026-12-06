@@ -4,12 +4,12 @@
 
 ## Site
 
-- [Homepage](https://buzzardsecurity.com/): Overview, client logos, our process, testimonials, industries served, and client satisfaction stats.
-- [Services](https://buzzardsecurity.com/services): Armed guards, VIP personal protection, residential security, and building & facility security in Lahore.
-- [Get a Quotation](https://buzzardsecurity.com/quotation): Free, itemised security quotation within 24 hours, with an enquiry form.
-- [Contact](https://buzzardsecurity.com/contact): Phone/WhatsApp, email, and both Lahore office addresses.
-- [About Us](https://buzzardsecurity.com/about-us): Message from the CEO and why clients choose Buzzard.
-- [Team](https://buzzardsecurity.com/team): Leadership team.
+- [Homepage](https://www.buzzardsecurity.com/): Overview, client logos, our process, testimonials, industries served, and client satisfaction stats.
+- [Services](https://www.buzzardsecurity.com/services): Armed guards, VIP personal protection, residential security, and building & facility security in Lahore.
+- [Get a Quotation](https://www.buzzardsecurity.com/quotation): Free, itemised security quotation within 24 hours, with an enquiry form.
+- [Contact](https://www.buzzardsecurity.com/contact): Phone/WhatsApp, email, and both Lahore office addresses.
+- [About Us](https://www.buzzardsecurity.com/about-us): Message from the CEO and why clients choose Buzzard.
+- [Team](https://www.buzzardsecurity.com/team): Leadership team.
 
 ## Services
 
@@ -27,4 +27,4 @@
 
 ## Optional
 
-- [Full site content](https://buzzardsecurity.com/llms-full.txt): Complete text of all sections on the homepage, for models that need the full detail rather than this summary.
+- [Full site content](https://www.buzzardsecurity.com/llms-full.txt): Complete text of all sections on the homepage, for models that need the full detail rather than this summary.

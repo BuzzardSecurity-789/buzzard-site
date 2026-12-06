@@ -59,14 +59,14 @@ export default function Hero() {
                 <strong className={`block font-head text-[1.8rem] font-semibold ${t.gradient ? "text-grad" : ""}`}>
                   {t.value}
                 </strong>
-                <span className="text-[13px] text-muted">{t.label}</span>
+                <span className="text-sm text-muted">{t.label}</span>
               </div>
             ))}
           </div>
         </Reveal>
 
         <Reveal variant="slideR" delay={0.15} className="relative w-full max-w-120 rounded-[28px] border border-line-2 bg-linear-to-b from-panel/85 to-bg/85 p-6.5 shadow-panel backdrop-blur-md lg:max-w-none">
-          <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
+          <div className="flex items-center justify-between font-mono text-xs uppercase tracking-[0.12em] text-muted">
             <span>{commandPanel.title}</span>
             <span className="inline-flex items-center gap-2 text-success-soft">
               <i className="size-2 animate-ping-ring rounded-full bg-success" />
@@ -93,7 +93,7 @@ export default function Hero() {
                 className="flex items-center justify-between rounded-xl border border-line bg-white/[0.035] px-4 py-3 text-sm"
               >
                 <span>{item.label}</span>
-                <span className="font-mono text-[11px] text-accent">{item.value}</span>
+                <span className="font-mono text-xs text-accent">{item.value}</span>
               </div>
             ))}
           </div>

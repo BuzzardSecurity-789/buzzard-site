@@ -12,7 +12,7 @@ export default function Stats() {
               <strong className="block font-head text-[clamp(2.4rem,4vw,3.4rem)] font-semibold leading-none">
                 {s.count ? <CountUp to={s.count} className="text-grad" /> : s.stat}
               </strong>
-              <h4 className="mb-1 mt-3.5 text-base">{s.label}</h4>
+              <h4 className="mb-1 mt-3.5 text-lg">{s.label}</h4>
               <p className="text-sm text-muted">{s.sub}</p>
             </Reveal>
           ))}

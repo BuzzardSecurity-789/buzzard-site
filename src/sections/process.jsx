@@ -13,8 +13,8 @@ export default function Process() {
           {process.map((p, i) => (
             <Reveal key={p.num} delay={i * 0.1} className="rounded-[20px] border border-light-2 bg-white p-7">
               <span className="text-grad font-head text-5xl font-bold leading-none">{p.num}</span>
-              <h3 className="mb-2 mt-4 text-xl">{p.title}</h3>
-              <p className="text-[15px] text-ink-muted">{p.body}</p>
+              <h3 className="mb-2 mt-4 text-2xl">{p.title}</h3>
+              <p className="text-base text-ink-muted">{p.body}</p>
               <div className="mt-5.5 h-0.75 overflow-hidden rounded-full bg-light-2">
                 <motion.i
                   className="block h-full bg-grad"

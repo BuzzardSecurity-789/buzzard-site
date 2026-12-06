@@ -5,10 +5,10 @@ export default function SectionHeading({ eyebrow, title, accent, body, center = 
   return (
     <Reveal className={`mb-13 max-w-180 ${center ? "mx-auto text-center" : ""}`}>
       <Eyebrow light={light}>{eyebrow}</Eyebrow>
-      <Heading className="mb-4 mt-3.5 text-[clamp(2rem,4.2vw,3.25rem)]">
+      <Heading className="mb-5 mt-4 text-[clamp(2.25rem,5vw,3.75rem)]">
         {title} {accent && <span className="text-grad">{accent}</span>}
       </Heading>
-      {body && <p className={`text-[17px] ${light ? "text-ink-muted" : "text-muted"}`}>{body}</p>}
+      {body && <p className={`text-lg ${light ? "text-ink-muted" : "text-muted"}`}>{body}</p>}
     </Reveal>
   );
 }

@@ -14,7 +14,7 @@ export default function AboutUs() {
             </div>
             <div className="p-6">
               <strong className="block font-head text-xl">{ceo.name}</strong>
-              <span className="text-[15px] text-muted">{ceo.role}</span>
+              <span className="text-base text-muted">{ceo.role}</span>
             </div>
           </Reveal>
 
@@ -22,7 +22,7 @@ export default function AboutUs() {
             <Eyebrow>{ceoMessage.eyebrow}</Eyebrow>
             <div className="mb-8 mt-6 flex flex-wrap gap-2.5">
               {ceoMessage.pillars.map((p) => (
-                <span key={p} className="rounded-full border border-accent/25 bg-grad-soft px-4 py-2 font-head text-[15px] font-medium">
+                <span key={p} className="rounded-full border border-accent/25 bg-grad-soft px-4 py-2 font-head text-base font-medium">
                   {p}
                 </span>
               ))}
@@ -34,7 +34,7 @@ export default function AboutUs() {
             ))}
             <div className="mt-8 border-t border-line pt-6">
               <strong className="font-head text-xl">{ceo.name}</strong>
-              <span className="block text-[15px] text-muted">{ceo.fullRole}</span>
+              <span className="block text-base text-muted">{ceo.fullRole}</span>
             </div>
           </Reveal>
         </div>

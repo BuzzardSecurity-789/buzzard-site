@@ -24,8 +24,8 @@ export default function Team() {
                 />
               </div>
               <div className="px-5.5 pb-6 pt-5">
-                <h3 className="text-lg">{m.name}</h3>
-                <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">{m.role}</span>
+                <h3 className="text-xl">{m.name}</h3>
+                <span className="font-mono text-xs uppercase tracking-[0.12em] text-accent">{m.role}</span>
               </div>
             </Reveal>
           ))}

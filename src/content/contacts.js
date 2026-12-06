@@ -16,11 +16,11 @@ export const contactContent = {
 };
 
 export const contacts = [
-  { icon: "phone", label: "Call or WhatsApp", value: phone.display, href: phone.whatsapp, external: true },
-  { icon: "mail", label: "Email", value: email, href: `mailto:${email}` },
-  { icon: "mapPin", label: "Head Office", value: "99-A Judicial Phase-II, Raiwind Road, Lahore" },
+  { icon: "call", label: "Call Us", value: phone.display, href: phone.tel },
+  { icon: "gmail", label: "Email", value: email, href: `mailto:${email}` },
+  { icon: "googleMaps", label: "Head Office", value: "99-A Judicial Phase-II, Raiwind Road, Lahore" },
   {
-    icon: "office",
+    icon: "googleMaps",
     label: "Sub Office",
     value: "40-A Ali Town, Raiwind Road, Lahore",
     mapUrl: "https://maps.google.com/maps?q=31.4621079%2C74.2458394&z=17&hl=en",

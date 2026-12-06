@@ -16,7 +16,7 @@ export default function Services() {
             >
               <span className="text-grad font-head text-[2.6rem] font-bold">{s.num}</span>
               <h2 className="text-[1.6rem]">{s.title}</h2>
-              <p className="text-[15px] text-muted sm:col-start-2 lg:col-start-auto">{s.body}</p>
+              <p className="text-base text-muted sm:col-start-2 lg:col-start-auto">{s.body}</p>
               <Button href={navCta.href} variant="ghost" className="justify-self-start sm:col-start-2 lg:col-start-auto">
                 {enquireLabel}
               </Button>

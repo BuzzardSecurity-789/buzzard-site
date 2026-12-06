@@ -26,7 +26,7 @@ export default function ServicesBento() {
                   <Icon name={s.icon} />
                 </div>
                 <h3 className={`mb-3 ${i === 0 ? "text-[2rem]" : "text-[1.45rem]"}`}>{s.title}</h3>
-                <p className="text-[15px] text-muted">{s.summary}</p>
+                <p className="text-base text-muted">{s.summary}</p>
                 {s.tags && (
                   <div className="mt-5.5 flex flex-wrap gap-2">
                     {s.tags.map((tag) => (

@@ -14,9 +14,9 @@ const fieldClass =
 function Field({ label, error, full = false, children }) {
   return (
     <label className={`grid gap-2 ${full ? "sm:col-span-2" : ""}`}>
-      <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">{label}</span>
+      <span className="font-mono text-xs uppercase tracking-[0.14em] text-muted">{label}</span>
       {children}
-      {error && <span className="text-[13px] text-error">{error}</span>}
+      {error && <span className="text-sm text-error">{error}</span>}
     </label>
   );
 }

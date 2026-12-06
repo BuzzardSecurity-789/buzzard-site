@@ -5,7 +5,7 @@ export default function ClientsMarquee() {
   return (
     <section className="border-y border-line bg-bg-2 py-12">
       <div className="mx-auto w-[min(1200px,92%)]">
-        <p className="mb-7 text-center font-mono text-[11px] uppercase tracking-[0.2em] text-dim">{clientsHeading}</p>
+        <p className="mb-7 text-center font-mono text-sm font-semibold uppercase tracking-[0.14em] text-muted">{clientsHeading}</p>
         <div className="mask-fade-x group overflow-hidden">
           <div className="flex w-max animate-marquee items-center gap-18 group-hover:[animation-play-state:paused]">
             {[...clients, ...clients, ...clients, ...clients].map((src, i) => (

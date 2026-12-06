@@ -22,8 +22,8 @@ export default function Testimonials() {
                   {t.initial}
                 </span>
                 <div>
-                  <strong className="block text-[15px]">{t.name}</strong>
-                  <span className="text-[13px] text-ink-muted">{t.role}</span>
+                  <strong className="block text-base">{t.name}</strong>
+                  <span className="text-sm text-ink-muted">{t.role}</span>
                 </div>
               </div>
             </Reveal>
