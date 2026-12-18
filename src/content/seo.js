@@ -65,7 +65,12 @@ export function pageMetadata({ title, description, path }) {
       url: path,
       images: [ogImage],
     },
-    twitter: { card: "summary_large_image", title, description, images: [ogImage.url] },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [ogImage.url],
+    },
   };
 }
 
@@ -112,7 +117,11 @@ export const organizationJsonLd = {
         addressRegion: "Punjab",
         addressCountry: "PK",
       },
-      geo: { "@type": "GeoCoordinates", latitude: 31.4621079, longitude: 74.2458394 },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 31.4621079,
+        longitude: 74.2458394,
+      },
     },
   ],
   areaServed: [
@@ -121,11 +130,23 @@ export const organizationJsonLd = {
   ],
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    dayOfWeek: [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday",
+    ],
     opens: "00:00",
     closes: "23:59",
   },
-  founder: { "@type": "Person", name: "Major Shaukat Ali (R)", jobTitle: "Chief Executive Officer" },
+  founder: {
+    "@type": "Person",
+    name: "Major Shaukat Ali (R)",
+    jobTitle: "Chief Executive Officer",
+  },
   contactPoint: {
     "@type": "ContactPoint",
     telephone: "+923334054012",

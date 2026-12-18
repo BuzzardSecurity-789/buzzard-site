@@ -14,8 +14,12 @@ export const ceo = {
 
 export const ceoMessage = {
   eyebrow: "Message from the CEO",
-  pillars: ["Professional people", "Disciplined operations", "Constant vigilance", "Clear understanding of risk"],
-  // Strings are plain text; { strong } segments are emphasised.
+  pillars: [
+    "Professional people",
+    "Disciplined operations",
+    "Constant vigilance",
+    "Clear understanding of risk",
+  ],
   paragraphs: [
     [
       "Welcome to Buzzard Security (Pvt.) Limited. At Buzzard Security, we understand that effective security is built on professional people, disciplined operations, constant vigilance, and a clear understanding of risk. Our responsibility goes beyond simply providing guards — we provide ",

@@ -1,4 +1,3 @@
-// Background photos fade behind the hero (faint, grayscale).
 export const heroPhotos = [
   "/images/slide1.jpeg",
   "/images/slide2.jpeg",
