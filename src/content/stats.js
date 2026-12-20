@@ -1,7 +1,7 @@
 export const statsHeading = {
   eyebrow: "By the numbers",
   title: "Built on consistency,",
-  accent: "discretion and results.",
+  accent: "discretion and results",
 };
 
 // `count` animates from 0; `stat` is shown as-is.

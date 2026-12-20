@@ -1,4 +1,4 @@
-export const clientsHeading = "Trusted by leading institutions";
+export const clientsHeading = "Clients we protect";
 
 export const clients = [
   "/images/logo1.png",

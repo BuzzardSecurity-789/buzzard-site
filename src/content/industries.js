@@ -1,6 +1,6 @@
 export const industriesHeading = {
   eyebrow: "Industries we serve",
-  title: "Protection for every sector.",
+  title: "Protection for every sector",
 };
 
 export const industries = [

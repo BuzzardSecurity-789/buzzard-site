@@ -1,14 +1,14 @@
 export const servicesHeading = {
   eyebrow: "What we do",
   title: "Specialized in what",
-  accent: "matters most.",
+  accent: "matters most",
   body: "Four core services, each planned around your site, your people and your risk — never a one-size package.",
 };
 
 export const servicesPageHero = {
   eyebrow: "What we do",
   title: "Specialized in what",
-  accent: "matters most.",
+  accent: "matters most",
   body: "Every service is planned around a senior officer's on-site risk assessment and monitored live by our command center.",
 };
 

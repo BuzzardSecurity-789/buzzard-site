@@ -7,25 +7,21 @@ export default function Team() {
     <>
       <PageHero {...teamHeading} />
       <section className="pb-[clamp(4.5rem,9vw,7.5rem)] pt-4">
-        <div className="mx-auto grid w-[min(1200px,92%)] gap-4.5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto grid w-[min(1200px,92%)] gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {team.map((m, i) => (
-            <Reveal
-              key={m.name}
-              delay={i * 0.06}
-              className="group overflow-hidden rounded-[20px] border border-line bg-panel transition duration-300 hover:-translate-y-1 hover:border-accent/35"
-            >
-              <div className="relative aspect-[4/4.3] overflow-hidden bg-linear-160 from-panel-2 to-bg">
+            <Reveal key={m.name} delay={i * 0.04} className="overflow-hidden rounded-2xl border border-line bg-panel">
+              <div className="relative aspect-[4/4.4] bg-panel-2">
                 <Image
                   src={m.photo}
                   alt={m.name}
                   fill
                   sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 290px"
-                  className="object-cover object-top grayscale-25 transition duration-500 group-hover:scale-105 group-hover:grayscale-0"
+                  className="object-cover object-top"
                 />
               </div>
-              <div className="px-5.5 pb-6 pt-5">
-                <h3 className="text-xl">{m.name}</h3>
-                <span className="font-mono text-xs uppercase tracking-[0.12em] text-accent">{m.role}</span>
+              <div className="px-6 pb-6 pt-5">
+                <h3 className="text-lg">{m.name}</h3>
+                <span className="text-sm text-muted">{m.role}</span>
               </div>
             </Reveal>
           ))}

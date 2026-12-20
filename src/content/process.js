@@ -1,6 +1,6 @@
 export const processHeading = {
   eyebrow: "How we work",
-  title: "From first call to full protection.",
+  title: "From first call to full protection",
 };
 
 export const process = [
@@ -11,12 +11,12 @@ export const process = [
   },
   {
     num: "02",
-    title: "Risk Assessment",
+    title: "Risk assessment",
     body: "A senior officer surveys the site or profile and maps every vulnerability in detail.",
   },
   {
     num: "03",
-    title: "Tailored Plan",
+    title: "Tailored plan",
     body: "You receive a clear, itemised protection plan and quotation — no packages, no jargon.",
   },
   {

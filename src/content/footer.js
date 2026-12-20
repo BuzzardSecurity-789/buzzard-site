@@ -4,7 +4,7 @@ export const footerBrand = {
   name: "Buzzard Security",
   suffix: "(Pvt) Ltd",
   tagline:
-    "Elite protection for those who demand reliability above all else. Serving banks, residences, commercial properties and VIP clients.",
+    "Licensed armed guards, VIP protection and site security for banks, residences and commercial properties across Lahore.",
 };
 
 export const footerColumns = [
