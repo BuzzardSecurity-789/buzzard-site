@@ -9,22 +9,22 @@ export const email = "buzzardlahore@gmail.com";
 export const contactContent = {
   eyebrow: "Get in touch",
   title: "Start with a",
-  accent: "conversation.",
+  accent: "conversation",
   body: "Whether you need a quote, a consultation, or have questions about how we can protect what matters most — we respond within 1 hour.",
   mapTitle: "Buzzard Security sub office location",
   mapEmbed: "https://maps.google.com/maps?q=31.4621079%2C74.2458394&z=15&output=embed",
 };
 
 export const contacts = [
-  { icon: "call", label: "Call Us", value: phone.display, href: phone.tel },
+  { icon: "call", label: "Call us", value: phone.display, href: phone.tel },
   { icon: "gmail", label: "Email", value: email, href: `mailto:${email}` },
-  { icon: "googleMaps", label: "Head Office", value: "99-A Judicial Phase-II, Raiwind Road, Lahore" },
+  { icon: "googleMaps", label: "Head office", value: "99-A Judicial Phase-II, Raiwind Road, Lahore" },
   {
     icon: "googleMaps",
-    label: "Sub Office",
+    label: "Sub office",
     value: "40-A Ali Town, Raiwind Road, Lahore",
     mapUrl: "https://maps.google.com/maps?q=31.4621079%2C74.2458394&z=17&hl=en",
-    mapLabel: "View on Google Maps →",
+    mapLabel: "View on Google Maps",
   },
 ];
 
@@ -37,9 +37,9 @@ export const contactForm = {
     service: { label: "Service needed" },
     message: { label: "Message", placeholder: "Describe your site, number of guards, shift timings…" },
   },
-  submitLabel: "Send enquiry →",
+  submitLabel: "Send enquiry",
   submittingLabel: "Sending…",
-  footnote: "Free, no-obligation consultation · We reply within 1 hour.",
+  footnote: "Free, no-obligation consultation · We reply within 1 hour",
   fallbackError: "Something went wrong. Please try again or call us.",
   success: {
     title: "Enquiry sent",

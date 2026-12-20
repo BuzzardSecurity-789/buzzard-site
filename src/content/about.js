@@ -1,7 +1,7 @@
 export const aboutHero = {
   eyebrow: "About us",
   title: "Protecting people. Securing assets.",
-  accent: "Building trust.",
+  accent: "Building trust",
 };
 
 export const ceo = {

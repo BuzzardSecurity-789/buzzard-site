@@ -1,7 +1,7 @@
 export const teamHeading = {
   eyebrow: "Our leadership",
   title: "The people behind",
-  accent: "your protection.",
+  accent: "your protection",
   body: "Led by a retired Army officer, our team combines military discipline with modern security operations.",
 };
 
