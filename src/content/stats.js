@@ -6,16 +6,8 @@ export const statsHeading = {
 
 
 export const stats = [
-  {
-    count: 26,
-    label: "Years of service",
-    sub: "Protecting Lahore since day one",
-  },
-  {
-    stat: "24/7",
-    label: "Live monitoring",
-    sub: "Every deployment, every hour",
-  },
+  { count: 27, label: "Years of service", sub: "Protecting Lahore since day one" },
+  { stat: "24/7", label: "Live monitoring", sub: "Every deployment, every hour" },
   { stat: "1 hr", label: "Response time", sub: "Average time to first reply" },
   {
     stat: "24 hr",
