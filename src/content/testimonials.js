@@ -1,3 +1,4 @@
+
 export const testimonialsHeading = {
   eyebrow: "Client voices",
   title: "Those we protect, speak.",
@@ -5,24 +6,59 @@ export const testimonialsHeading = {
 
 export const testimonials = [
   {
+    company: "Shajar Roads Limited",
+    name: "Agha M. Ali",
+    role: "Admin",
+    initial: "A",
     quote:
-      "Buzzard Security transformed how we approach branch protection. Their team is professional, discreet, and genuinely reassuring to have on-site every single day.",
-    initial: "R",
-    name: "Richard Al-Mansoori",
-    role: "Head of Operations — First National Bank",
+      "Buzzard Security has consistently demonstrated professionalism and discipline. Their reliable security arrangements give us confidence that our people and premises are in capable hands.",
   },
   {
+    company: "Sanpak Engineering",
+    name: "M. Irfan",
+    role: "Admin",
+    initial: "M",
     quote:
-      "As someone who requires personal protection at a demanding level, I had high expectations. Buzzard exceeded every single one. Absolute confidence in their agents.",
-    initial: "S",
-    name: "Sara Khalid",
-    role: "Managing Director — Prestige Holdings",
+      "We value their commitment to maintaining a secure working environment. Their team's conduct, coordination, and attention to detail reflect a high standard of security service.",
   },
   {
+    company: "New Castle Developers",
+    name: "Ifrahim Khan",
+    role: "Admin",
+    initial: "I",
     quote:
-      "Our estate has never felt safer. The team integrates into our daily life without disruption, yet responds instantly when it matters. Worth every penny.",
-    initial: "J",
-    name: "James Whitmore",
-    role: "Private Client — Lakeview Residences",
+      "Having a dependable security partner is essential in our industry. Buzzard Security brings professionalism, vigilance, and a reassuring presence to our premises.",
+  },
+  {
+    company: "P & D Pvt Limited",
+    name: "Muhammad Waheed",
+    role: "Admin",
+    initial: "M",
+    quote:
+      "Their team understands the importance of responsibility and consistency. We appreciate their disciplined approach and commitment to maintaining a safe environment.",
+  },
+  {
+    company: "Million Classic Cables",
+    name: "Farhan Butt",
+    role: "General Manager",
+    initial: "F",
+    quote:
+      "Buzzard Security provides the level of professionalism and reliability we expect from a security partner. Their team's presence and commitment make a real difference.",
+  },
+  {
+    company: "Shami Traders & Feeds",
+    name: "Muhammad Shahid",
+    role: "Admin",
+    initial: "M",
+    quote:
+      "Their security personnel demonstrate discipline, attentiveness, and professionalism. It is reassuring to work with a team that takes its responsibilities seriously.",
+  },
+  {
+    company: "Rijas Group",
+    name: "Nazir Ahmed",
+    role: "Admin",
+    initial: "N",
+    quote:
+      "We appreciate Buzzard Security's commitment to dependable protection and professional service. Their consistent approach gives us greater peace of mind.",
   },
 ];
